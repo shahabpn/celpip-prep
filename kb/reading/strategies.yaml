@@ -1,0 +1,31 @@
+general:
+  - title: Read the question before the text.
+    tip: Knowing what you're looking for turns 400 words of scanning into 40.
+  - title: Skim the structure first (15 seconds).
+    tip: Note paragraph topics, speaker names, and any bold/italic markers. This map saves minutes later.
+  - title: Expect paraphrase, not quotation.
+    tip: Correct answers restate the text in different words. An option that matches key words verbatim is often a trap.
+  - title: Eliminate, don't pick.
+    tip: Rule out the two most wrong options first. Then compare the remaining two side-by-side.
+  - title: Manage time per question.
+    tip: Budget ~1 minute per question. Flag anything that takes longer and return with fresh eyes.
+  - title: Never leave blanks.
+    tip: No penalty for wrong answers — a guess beats a blank every time.
+
+by_part:
+  part_1:
+    - Read the first email first, then the questions, then scan back for each detail.
+    - Pay attention to the relationship (friend vs. colleague, parent vs. child) — it drives tone and what's "normal" to say.
+    - Drop-down completions in the reply must match the *first* email's facts. If Jared said he's arriving Friday, the reply can't say "see you Saturday."
+  part_2:
+    - Before reading the email, spend 10 seconds on the diagram so you know what information is where.
+    - Numbers, proper nouns, and small labels are usually tested. Circle them mentally.
+    - If two options seem possible, pick the one that fits *exactly* what the diagram shows, not what's implied.
+  part_3:
+    - Focus on the first sentence of each paragraph to map ideas before filling drop-downs.
+    - Pronouns (it, they, this) usually refer to something nearby — don't lose track of the referent.
+    - Watch for contrast words (however, yet, although). They often signal tested ideas.
+  part_4:
+    - Identify who holds each viewpoint before reading the comment. Keep a mental list: A says X, B says Y.
+    - The online comment usually sides with or pushes back against one of the views — figure out which.
+    - Tone words ("unfortunately," "admirably," "regrettably") often signal the comment-writer's stance.

@@ -1,8 +1,10 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Card, CardBody } from "../ui/Card";
-import { Badge, Chip } from "../ui/Badge";
+import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Input } from "@/components/ui/input";
+import { ScrollArea, ScrollBar } from "@/components/ui/scroll-area";
 
 type Word = {
   word?: string;
@@ -14,21 +16,6 @@ type Word = {
 };
 type Theme = { id?: string; name?: string; words?: Word[] };
 type Collocation = { head?: string; items?: string[] };
-
-const POS_COLOR: Record<string, string> = {
-  noun: "info",
-  verb: "success",
-  adj: "warn",
-  adjective: "warn",
-  adv: "danger",
-  adverb: "danger",
-};
-
-function posVariant(pos?: string): "info" | "success" | "warn" | "danger" | "neutral" {
-  if (!pos) return "neutral";
-  const key = pos.toLowerCase();
-  return (POS_COLOR[key] as "info" | "success" | "warn" | "danger") ?? "neutral";
-}
 
 export default function VocabularyView({ data }: { data: unknown }) {
   const d = (data ?? {}) as { themes?: Theme[]; collocations?: Collocation[] };
@@ -53,104 +40,129 @@ export default function VocabularyView({ data }: { data: unknown }) {
       .filter((t) => (t.words ?? []).length > 0);
   }, [themes, q, activeTheme]);
 
-  const totalWords = themes.reduce((n, t) => n + (t.words?.length ?? 0), 0);
+  const total = themes.reduce((n, t) => n + (t.words?.length ?? 0), 0);
   const shown = filtered.reduce((n, t) => n + (t.words?.length ?? 0), 0);
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-wrap items-center gap-3">
-        <input
+    <div className="space-y-4 sm:space-y-6">
+      <div className="flex items-center gap-2">
+        <Input
           type="search"
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder="Filter words, meanings, examples…"
-          className="flex-1 min-w-[14rem] rounded-md border border-black/15 bg-white px-3 py-2 text-sm outline-none focus:border-black dark:border-white/20 dark:bg-neutral-900 dark:focus:border-white"
+          placeholder="Filter words…"
+          className="flex-1"
         />
-        <p className="text-xs text-neutral-500">
-          {shown} of {totalWords}
-        </p>
+        <Badge variant="outline" className="shrink-0">
+          {shown}/{total}
+        </Badge>
       </div>
 
-      <div className="flex flex-wrap gap-1">
-        <button
-          onClick={() => setActiveTheme(null)}
-          className={`rounded-full px-3 py-1 text-xs ${
-            !activeTheme
-              ? "bg-black text-white dark:bg-white dark:text-black"
-              : "bg-neutral-100 text-neutral-700 hover:bg-neutral-200 dark:bg-neutral-900 dark:text-neutral-200 dark:hover:bg-neutral-800"
-          }`}
-        >
-          All ({totalWords})
-        </button>
-        {themes.map((t) => (
-          <button
-            key={t.id}
-            onClick={() => setActiveTheme(t.id === activeTheme ? null : t.id ?? null)}
-            className={`rounded-full px-3 py-1 text-xs ${
-              activeTheme === t.id
-                ? "bg-black text-white dark:bg-white dark:text-black"
-                : "bg-neutral-100 text-neutral-700 hover:bg-neutral-200 dark:bg-neutral-900 dark:text-neutral-200 dark:hover:bg-neutral-800"
-            }`}
-          >
-            {t.name} ({t.words?.length ?? 0})
-          </button>
-        ))}
-      </div>
+      <ScrollArea className="w-full whitespace-nowrap">
+        <div className="flex gap-1 pb-2">
+          <CatChip active={!activeTheme} onClick={() => setActiveTheme(null)}>
+            All ({total})
+          </CatChip>
+          {themes.map((t) => (
+            <CatChip
+              key={t.id}
+              active={activeTheme === t.id}
+              onClick={() => setActiveTheme(t.id === activeTheme ? null : t.id ?? null)}
+            >
+              {t.name} ({t.words?.length ?? 0})
+            </CatChip>
+          ))}
+        </div>
+        <ScrollBar orientation="horizontal" />
+      </ScrollArea>
 
-      <div className="space-y-8">
+      <div className="space-y-6 sm:space-y-8">
         {filtered.map((t) => (
           <section key={t.id ?? t.name}>
             <h3 className="mb-3 text-base font-semibold">{t.name}</h3>
-            <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {t.words?.map((w, i) => (
-                <Card key={i}>
-                  <CardBody className="space-y-2 text-sm">
+                <Card key={i} size="sm">
+                  <CardContent className="space-y-2 text-sm">
                     <div className="flex items-baseline justify-between gap-2">
                       <span className="text-base font-semibold">{w.word}</span>
                       {w.part_of_speech && (
-                        <Badge variant={posVariant(w.part_of_speech)}>{w.part_of_speech}</Badge>
+                        <Badge variant="outline" className="text-[10px]">
+                          {w.part_of_speech}
+                        </Badge>
                       )}
                     </div>
-                    {w.meaning && <p className="text-neutral-700 dark:text-neutral-300">{w.meaning}</p>}
+                    {w.meaning && <p className="text-foreground/90">{w.meaning}</p>}
                     {w.example && (
-                      <p className="border-l-2 border-neutral-300 pl-3 text-xs text-neutral-600 dark:border-neutral-700 dark:text-neutral-400">
-                        "{w.example}"
+                      <p className="border-l-2 border-border pl-3 text-xs text-muted-foreground">
+                        &ldquo;{w.example}&rdquo;
                       </p>
                     )}
                     <div className="flex flex-wrap gap-1">
-                      {w.celpip_use && <Chip>{w.celpip_use}</Chip>}
+                      {w.celpip_use && (
+                        <Badge variant="secondary" className="text-[10px]">
+                          {w.celpip_use}
+                        </Badge>
+                      )}
                       {w.synonyms?.map((s) => (
-                        <Chip key={s}>≈ {s}</Chip>
+                        <Badge key={s} variant="outline" className="text-[10px]">
+                          ≈ {s}
+                        </Badge>
                       ))}
                     </div>
-                  </CardBody>
+                  </CardContent>
                 </Card>
               ))}
             </div>
           </section>
         ))}
-        {filtered.length === 0 && <p className="text-sm text-neutral-500">No words match your filter.</p>}
+        {filtered.length === 0 && <p className="text-sm text-muted-foreground">No words match your filter.</p>}
       </div>
 
       {collocations.length > 0 && (
         <section>
           <h3 className="mb-3 text-base font-semibold">Collocations</h3>
-          <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {collocations.map((c, i) => (
-              <Card key={i}>
-                <CardBody className="text-sm">
+              <Card key={i} size="sm">
+                <CardContent className="text-sm">
                   <div className="mb-2 font-semibold">{c.head}</div>
                   <div className="flex flex-wrap gap-1">
                     {c.items?.map((item, j) => (
-                      <Chip key={j}>{item}</Chip>
+                      <Badge key={j} variant="outline" className="text-[11px]">
+                        {item}
+                      </Badge>
                     ))}
                   </div>
-                </CardBody>
+                </CardContent>
               </Card>
             ))}
           </div>
         </section>
       )}
     </div>
+  );
+}
+
+function CatChip({
+  children,
+  active,
+  onClick,
+}: {
+  children: React.ReactNode;
+  active: boolean;
+  onClick: () => void;
+}) {
+  return (
+    <button
+      onClick={onClick}
+      className={`shrink-0 rounded-full px-3 py-1 text-xs transition ${
+        active
+          ? "bg-primary text-primary-foreground"
+          : "bg-muted text-foreground hover:bg-muted/80"
+      }`}
+    >
+      {children}
+    </button>
   );
 }

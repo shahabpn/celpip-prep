@@ -1,0 +1,105 @@
+openings:
+  formal_email:
+    - "I am writing to express a concern I have about..."
+    - "I am writing you to discuss..."
+    - "I want to thank you for..."
+    - "I would like to bring something to your attention."
+    - "This is a copy of the report regarding..."
+    - "I hope this message finds you well."
+    - "I am writing on behalf of..."
+    - "I am writing to request..."
+  informal_email:
+    - "I just wanted to send you a quick email to..."
+    - "Hi <name>, how have you been?"
+    - "Hope you're doing well!"
+    - "I heard the news and wanted to reach out."
+    - "I just wanted to give you my two cents on..."
+    - "It's been a while — I wanted to catch up about..."
+    - "Just a quick note to let you know..."
+  survey_agreement:
+    - "I personally think <option> would be a great idea."
+    - "I personally think <option> should be <built/approved>."
+    - "In my opinion, <option> would benefit us in several ways."
+    - "I strongly believe that <option> is the better choice."
+    - "I would like to choose <option> because..."
+    - "Personally, I think <option> would be a better choice."
+  survey_disagreement:
+    - "I personally think <option> is not the right choice for our community."
+    - "Although <option> sounds appealing, I believe <alternative> would serve us better."
+    - "Even though there are some benefits, I would not recommend <option>."
+    - "In my opinion, <option> creates more problems than it solves."
+    - "I would prefer not to support <option> for several reasons."
+
+transitions:
+  adding:
+    - "Firstly, ... / Secondly, ..."
+    - "Another reason why..."
+    - "Additionally,"
+    - "Furthermore,"
+    - "Not to mention,"
+    - "In addition to this,"
+    - "Also,"
+  contrasting:
+    - "Even though <X>, <Y>."
+    - "However,"
+    - "On the other hand,"
+    - "Although <X>, <Y>."
+    - "Despite <X>,"
+    - "There is, however, one thing..."
+    - "While <X> may seem appealing, <Y>."
+  concluding:
+    - "Considering these reasons,"
+    - "Given these reasons,"
+    - "In conclusion,"
+    - "To sum up,"
+    - "All things considered,"
+    - "Again, these are my personal beliefs, but I will support whatever <X> decides."
+    - "I appreciate the opportunity to provide input on this issue."
+  exemplifying:
+    - "For example,"
+    - "For instance,"
+    - "In my experience,"
+    - "When <a real comparable situation happened>, it resulted in..."
+    - "A good example of this is..."
+    - "To illustrate,"
+
+closings:
+  formal:
+    - "Sincerely,"
+    - "Regards,"
+    - "Best regards,"
+    - "Yours truly,"
+    - "Thank you for this consideration,"
+    - "Thank you for taking this into consideration,"
+    - "I look forward to your response,"
+  informal:
+    - "Looking forward to seeing you,"
+    - "Talk soon,"
+    - "Take care,"
+    - "Love,"
+    - "Cheers,"
+    - "All the best,"
+
+stance_markers:
+  strong_opinion:
+    - "I strongly believe that..."
+    - "I personally think..."
+    - "In my opinion,"
+    - "There is no doubt that..."
+    - "I am convinced that..."
+    - "It is clear to me that..."
+  hedged_opinion:
+    - "It seems to me that..."
+    - "I tend to think..."
+    - "From what I can see,"
+    - "In most cases,"
+    - "Generally speaking,"
+    - "It might be better to..."
+    - "Perhaps <X> would be a more practical option."
+  concession:
+    - "Even though <X>, <Y>."
+    - "While it is true that <X>, <Y>."
+    - "I understand that <X>, but <Y>."
+    - "Admittedly, <X>. However, <Y>."
+    - "Of course, <X> has its merits, yet <Y>."
+    - "Some may argue that <X>; nevertheless, <Y>."

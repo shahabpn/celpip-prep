@@ -1,7 +1,7 @@
 import Database from "better-sqlite3";
 import path from "node:path";
 
-const DB_PATH = path.join(process.cwd(), "..", "kb", "celpip.db");
+const DB_PATH = path.join(process.cwd(), "kb", "celpip.db");
 
 let db: Database.Database | null = null;
 function getDb(): Database.Database {

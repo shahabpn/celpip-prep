@@ -1,0 +1,386 @@
+# CELPIP Common Errors
+# Source: /Users/moodiaan/Desktop/CELPIP/pdfs/extracted/common-errors.txt
+# All errors below are adapted from the Paragon Testing "Common CELPIP Errors"
+# ebook (examples, practice items, and "be aware" notes in Units 1-25).
+# Nothing in this file is invented; every wrong/right pair is grounded in that source.
+
+categories:
+  - id: articles
+    name: Articles (a/an/the)
+    description: Omitting, adding, or misusing a, an, and the — a constant distraction to raters.
+    errors:
+      - wrong: "I immigrated to the Canada from the Japan."
+        right: "I immigrated to Canada from Japan."
+        explanation: Most singular proper nouns (country names) do not take the definite article "the".
+      - wrong: "I come from Dominican Republic."
+        right: "I come from the Dominican Republic."
+        explanation: Some country names officially include "the" (the Dominican Republic, the Netherlands, the United Kingdom, the United Arab Emirates, the Bahamas).
+      - wrong: "New teacher at St. Anne's School is from Quebec City."
+        right: "The new teacher at St. Anne's School is from Quebec City."
+        explanation: When a noun is specified by modifiers ("new", "at St. Anne's"), both speaker and listener know which one — use "the".
+      - wrong: "I'm visiting the Edmonton next month."
+        right: "I'm visiting Edmonton next month."
+        explanation: Do not use "the" before most singular proper nouns (cities, most countries, personal names).
+      - wrong: "Lend me the your car keys."
+        right: "Lend me your car keys."
+        explanation: Do not combine "the" with possessives (my, your, his), demonstratives (this, that), or other articles.
+      - wrong: "People often say that the life is what you make it."
+        right: "People often say that life is what you make it."
+        explanation: Do not use "the" with abstract nouns used in a general sense meaning "all" or "in general".
+      - wrong: "Please call gas company, so they can check furnace for leaks."
+        right: "Please call the gas company, so they can check the furnace for leaks."
+        explanation: Use "the" before nouns both speaker and listener recognize from shared context (the local gas company, the furnace in the house).
+      - wrong: "I'll use my money to buy a furniture."
+        right: "I'll use my money to buy some furniture."
+        explanation: Uncountable nouns like "furniture" cannot take the indefinite article "a/an"; use "some" or a unit expression ("a piece of furniture").
+      - wrong: "Is she from United Arab Emirates or Oman?"
+        right: "Is she from the United Arab Emirates or Oman?"
+        explanation: Country names that are plural or contain "Kingdom/Republic/States/Emirates" take "the"; Oman does not.
+      - wrong: "In future, anyone who can't come to work must give twenty-four hours' notice."
+        right: "In the future, anyone who can't come to work must give twenty-four hours' notice."
+        explanation: The fixed English expression is "in the future"; "in future" is a British usage that CELPIP raters expect in its North American form.
+      - wrong: "Do you know Mr. Patel, Manager of the branch?"
+        right: "Do you know Mr. Patel, the manager of the branch?"
+        explanation: When a title is used as a role description (not as part of the name), precede it with "the" and lowercase it.
+
+  - id: prepositions
+    name: Prepositions (time and place)
+    description: Errors with in/at/on for time references, plus other preposition slips that reviewers flag in Writing.
+    errors:
+      - wrong: "I was born in February 14th 1982."
+        right: "I was born on February 14th, 1982."
+        explanation: Use "on" for specific dates and days; "in" is for months, years, and seasons.
+      - wrong: "I'll be there at a minute."
+        right: "I'll be there in a minute."
+        explanation: Use "in" for points in the future (in a minute, in a few weeks).
+      - wrong: "What time at Sunday do you expect to meet her?"
+        right: "What time on Sunday do you expect to meet her?"
+        explanation: Days of the week take "on", not "at".
+      - wrong: "We usually go home on Christmastime."
+        right: "We usually go home at Christmastime."
+        explanation: Use "at" for an entire holiday period (at Christmas, at Easter); "on" is for a single holiday day (on Christmas Day).
+      - wrong: "Sandra usually does her shopping in Sundays."
+        right: "Sandra usually does her shopping on Sundays."
+        explanation: Days of the week always take "on", including plural habits (on Mondays).
+      - wrong: "See you at next week."
+        right: "See you next week."
+        explanation: Do not use at/on/in before "next", "last", "this", or "that" in time expressions.
+      - wrong: "I believe Michael said he had handed in his paper on last Tuesday."
+        right: "I believe Michael said he had handed in his paper last Tuesday."
+        explanation: No preposition is needed before "last Tuesday"; "last/next + day" already functions as an adverbial.
+      - wrong: "When on the afternoon do you expect him?"
+        right: "When in the afternoon do you expect him?"
+        explanation: Parts of the day (morning, afternoon, evening) take "in"; "on" is used only when combined with a day (on Friday afternoon).
+      - wrong: "There are always fireworks at Canada Day."
+        right: "There are always fireworks on Canada Day."
+        explanation: A single holiday day uses "on"; a holiday period uses "at".
+      - wrong: "I didn't attend classes on that week."
+        right: "I didn't attend classes that week."
+        explanation: No preposition before "that week"; the demonstrative replaces the preposition.
+
+  - id: verb_tense
+    name: Verb Tense (present perfect, passive, conditional)
+    description: Choosing the right tense/voice for past events with present relevance and for hypothetical situations.
+    errors:
+      - wrong: "I know Pedro since he was five years old."
+        right: "I have known Pedro since he was five years old."
+        explanation: Present perfect is required for a past state continuing up to the present.
+      - wrong: "Many of us walk to work because gas prices rose so high."
+        right: "Many of us walk to work because gas prices have risen so high."
+        explanation: When a past event causes a present result, use present perfect, not simple past.
+      - wrong: "Summer break is become an expected part of the school calendar."
+        right: "Summer break has become an expected part of the school calendar."
+        explanation: Present perfect is formed with has/have + past participle, not "is" + past participle.
+      - wrong: "I am lost my glasses."
+        right: "I have lost my glasses."
+        explanation: Present perfect needs "have" as the auxiliary; "am" creates a malformed passive.
+      - wrong: "I am encourage by your good news."
+        right: "I am encouraged by your good news."
+        explanation: The passive voice requires the past participle, not the base form of the verb.
+      - wrong: "Soccer enjoyed by many Canadians."
+        right: "Soccer is enjoyed by many Canadians."
+        explanation: The passive requires some form of "be" before the past participle.
+      - wrong: "Income tax returns must submit to Revenue Canada every April."
+        right: "Income tax returns must be submitted to Revenue Canada every April."
+        explanation: After a modal, the passive needs "be + past participle".
+      - wrong: "If you handed in your report by tomorrow, I will appreciate it."
+        right: "If you handed in your report by tomorrow, I would appreciate it."
+        explanation: Second conditional (unreal/polite request) pairs past simple in the if-clause with "would + base verb" in the result clause.
+      - wrong: "If I had to give you a medal, I will give you the gold."
+        right: "If I had to give you a medal, I would give you the gold."
+        explanation: Hypothetical conditions require "would" in the result clause, not "will".
+      - wrong: "If anyone is caught cheating, they would be disciplined."
+        right: "If anyone is caught cheating, they will be disciplined."
+        explanation: 'A real, predictive condition uses first conditional — present simple + "will + base verb".'
+      - wrong: "It was only two days ago that I have made this reservation."
+        right: "It was only two days ago that I made this reservation."
+        explanation: A specific past time marker ("two days ago") requires simple past, not present perfect.
+
+  - id: subject_verb_agreement
+    name: Subject-Verb Agreement
+    description: Matching verbs with their true subjects even when phrases intervene or quantifiers look tricky.
+    errors:
+      - wrong: "In our company, sometimes the technicians runs the meetings."
+        right: "In our company, sometimes the technicians run the meetings."
+        explanation: The plural subject "technicians" takes a plural verb "run".
+      - wrong: "The tiles on the new floor is slippery."
+        right: "The tiles on the new floor are slippery."
+        explanation: Ignore the prepositional phrase "on the new floor"; the subject "tiles" is plural.
+      - wrong: "Laura has signed two contracts that starts on January 1st."
+        right: "Laura has signed two contracts that start on January 1st."
+        explanation: The relative pronoun "that" refers to "contracts" (plural), so the verb must be plural.
+      - wrong: "The desserts at the café across from the hotel is expensive."
+        right: "The desserts at the café across from the hotel are expensive."
+        explanation: The subject is "desserts", not "hotel"; intervening prepositional phrases don't change agreement.
+      - wrong: "Your education and experience makes you an asset to us."
+        right: "Your education and experience make you an asset to us."
+        explanation: Two elements joined by "and" form a plural compound subject.
+      - wrong: "Forty kilometres are a short commute in this city."
+        right: "Forty kilometres is a short commute in this city."
+        explanation: Expressions of distance, time, money, and weight are treated as singular units.
+      - wrong: "The number of parks in Canada impress many newcomers."
+        right: "The number of parks in Canada impresses many newcomers."
+        explanation: '"The number of" is singular; "a number of" meaning "some" is plural.'
+      - wrong: "The Philippines are a source of many immigrants to Canada."
+        right: "The Philippines is a source of many immigrants to Canada."
+        explanation: Country names ending in -s (the Philippines, the Netherlands, the United States) are treated as singular.
+      - wrong: "Our staff are highly trained."
+        right: "Our staff is highly trained."
+        explanation: Collective nouns like staff, team, audience, and committee are typically singular in North American English.
+      - wrong: "Everyone at all our branches feel ready for the changes."
+        right: "Everyone at all our branches feels ready for the changes."
+        explanation: Indefinite pronouns (everyone, anyone, nobody, someone) are always singular.
+      - wrong: "Finding the best employees rank high on my list of priorities."
+        right: "Finding the best employees ranks high on my list of priorities."
+        explanation: Gerund subjects ("finding...") are singular.
+
+  - id: word_choice
+    name: Word Choice (homonyms, malapropisms, redundancy)
+    description: Picking the right word — not a similar-sounding imposter — and cutting wasted words.
+    errors:
+      - wrong: "My brother has chronicle pain in his back."
+        right: "My brother has chronic pain in his back."
+        explanation: '"Chronicle" (a record of events) is confused with "chronic" (long-lasting) — a malapropism from similar sound.'
+      - wrong: "I'd steak my life on your ability to pass the test."
+        right: "I'd stake my life on your ability to pass the test."
+        explanation: '"Steak" is a cut of meat; "stake" (homonym) means to bet or risk.'
+      - wrong: "Canada doesn't have any nuclear measles."
+        right: "Canada doesn't have any nuclear missiles."
+        explanation: '"Measles" is a disease; "missiles" are weapons — classic malapropism.'
+      - wrong: "My brother wears too much colon."
+        right: "My brother wears too much cologne."
+        explanation: '"Colon" is body anatomy; "cologne" is perfume.'
+      - wrong: "My family and I are busy planning our annul camping trip."
+        right: "My family and I are busy planning our annual camping trip."
+        explanation: '"Annul" means to cancel; "annual" means yearly.'
+      - wrong: "The author decided that she would write an autobiography of her life story."
+        right: "The author decided that she would write an autobiography."
+        explanation: An autobiography already is a person's life story; "of her life story" is redundant.
+      - wrong: "My sister just had same identical twins."
+        right: "My sister just had identical twins."
+        explanation: Identical already implies "same"; using both is redundant.
+      - wrong: "Jack had so much work to do that he only got home at 3 a.m. in the morning."
+        right: "Jack had so much work to do that he only got home at 3 a.m."
+        explanation: '"a.m." already means "in the morning"; never write "3 a.m. in the morning".'
+      - wrong: "In my opinion, your opinion is a poor one."
+        right: "I believe your opinion is a poor one."
+        explanation: Repeating "opinion" is awkward; substitute a synonym to avoid redundancy.
+      - wrong: "I thought you did a really good job with that."
+        right: "I thought you did a good job with that."
+        explanation: Vague intensifiers like "really" and "very" usually add nothing; cut them in formal writing.
+
+  - id: word_order
+    name: Word Order (modifiers, adjective order, fragments)
+    description: Putting modifiers and sentence parts in positions that preserve clear meaning.
+    errors:
+      - wrong: "The customers are buying helmets that want to play hockey."
+        right: "The customers that want to play hockey are buying helmets."
+        explanation: Place adjective clauses immediately after the noun they modify; otherwise the meaning becomes absurd (helmets don't play hockey).
+      - wrong: "The tourist hailed the taxi cab waiting on the sidewalk."
+        right: "Waiting on the sidewalk, the tourist hailed the taxi cab."
+        explanation: Misplaced participial phrase — the tourist, not the taxi cab, was waiting on the sidewalk.
+      - wrong: "Growing up in a creative family, an arts career is an option."
+        right: "Growing up in a creative family, Noah has the option of an arts career."
+        explanation: Dangling modifier — name the actor that the introductory phrase refers to in the main clause.
+      - wrong: "Climbing Mount Logan, an oxygen tank is needed."
+        right: "Climbing Mount Logan, mountaineers need an oxygen tank."
+        explanation: The oxygen tank isn't climbing; add the logical subject (mountaineers) to the main clause.
+      - wrong: "The neighbour upstairs just adopted energetic three puppies."
+        right: "The neighbour upstairs just adopted three energetic puppies."
+        explanation: Adjective order is number before opinion/quality (3 > energetic > puppies).
+      - wrong: "My friend paints beautiful watercolour small paintings."
+        right: "My friend paints beautiful small watercolour paintings."
+        explanation: Correct adjective order is opinion > size > material (beautiful > small > watercolour).
+      - wrong: "Let's eat at that Lebanese new delicious restaurant."
+        right: "Let's eat at that delicious new Lebanese restaurant."
+        explanation: Order is opinion > age > nationality (delicious > new > Lebanese).
+      - wrong: "I recommend Dollar Den. Because everybody likes a bargain."
+        right: "I recommend Dollar Den because everybody likes a bargain."
+        explanation: Sentence fragment — a dependent clause starting with "because" cannot stand alone.
+      - wrong: "Daria lived in the Czech Republic. From 2009 to 2013."
+        right: "Daria lived in the Czech Republic from 2009 to 2013."
+        explanation: A prepositional phrase is a fragment; attach it to the main clause.
+      - wrong: "This is a great opportunity I strongly recommend this option."
+        right: "This is a great opportunity. I strongly recommend this option."
+        explanation: Two independent clauses fused with no punctuation form a run-on; separate with a period or coordinate with a conjunction.
+      - wrong: "I would appreciate a call, you can reach me at 204-555-5555."
+        right: "I would appreciate a call, and you can reach me at 204-555-5555."
+        explanation: Comma splice — two independent clauses joined only by a comma need a coordinating conjunction (and, but, so).
+
+  - id: plurals_countables
+    name: Plurals and Countable/Uncountable Nouns
+    description: Deciding which nouns take -s and which use unit expressions like "a piece of".
+    errors:
+      - wrong: "I've been busy with exams and other stuffs."
+        right: "I've been busy with exams and other stuff."
+        explanation: '"Stuff" is always uncountable and has no plural form.'
+      - wrong: "We are collecting informations about your degree of satisfaction."
+        right: "We are collecting information about your degree of satisfaction."
+        explanation: '"Information" is uncountable; use "pieces of information" for enumeration.'
+      - wrong: "Kako is attending college in order to acquire more knowledges."
+        right: "Kako is attending college in order to acquire more knowledge."
+        explanation: '"Knowledge" is uncountable; it cannot be pluralized.'
+      - wrong: "If it's a nice weather, I do errands."
+        right: "If the weather is nice, I do errands."
+        explanation: '"Weather" is uncountable — don''t use the indefinite article "a" and don''t add -s.'
+      - wrong: "Angela doesn't carry a lot of baggages when she travels."
+        right: "Angela doesn't carry a lot of baggage when she travels."
+        explanation: '"Baggage" and "luggage" are uncountable; use "pieces of baggage" to count.'
+      - wrong: "In five minutes we'll stop for a gas."
+        right: "In five minutes we'll stop for gas."
+        explanation: '"Gas" (fuel) is uncountable; don''t use "a" in front of it.'
+      - wrong: "This will be an opportunity for you to throw out your garbages."
+        right: "This will be an opportunity for you to throw out your garbage."
+        explanation: '"Garbage" is uncountable and has no plural form.'
+      - wrong: "On behalf of all management and staffs, I congratulate you."
+        right: "On behalf of all management and staff, I congratulate you."
+        explanation: '"Staff" is a collective/uncountable noun in this sense; use "staff members" if you need to emphasize individuals.'
+      - wrong: "I want to make you awareness of this product's features."
+        right: "I want to make you aware of this product's features."
+        explanation: '"Awareness" is a noun; the adjective "aware" is needed after "make you".'
+      - wrong: "Everyone is welcome regardless of their culture or religious."
+        right: "Everyone is welcome regardless of their culture or religion."
+        explanation: '"Religious" is an adjective; the noun form needed here is "religion".'
+
+  - id: confused_pairs
+    name: Confused Pairs
+    description: Near-twin words writers mix up — their/there/they're, affect/effect, loose/lose, etc. Sourced from the homonyms and malapropisms unit plus word-form examples.
+    errors:
+      - wrong: "I hope I don't make any spelling airs on the test."
+        right: "I hope I don't make any spelling errors on the test."
+        explanation: '"Air" (atmosphere) confused with "error" (mistake) by similar sound.'
+      - wrong: "When the crowd started to cheer, it almost blue the roof off the stadium."
+        right: "When the crowd started to cheer, it almost blew the roof off the stadium."
+        explanation: '"Blue" is a colour; "blew" is past tense of "blow".'
+      - wrong: "My dog has fleece."
+        right: "My dog has fleas."
+        explanation: '"Fleece" is wool from a sheep; "fleas" are the pests that bite dogs.'
+      - wrong: "I don't think I could endorse a full marathon."
+        right: "I don't think I could endure a full marathon."
+        explanation: '"Endorse" means to approve; "endure" means to tolerate hardship.'
+      - wrong: "I was completely odd by how beautiful Lake Louise was."
+        right: "I was completely awed by how beautiful Lake Louise was."
+        explanation: '"Odd" means strange; "awed" means overwhelmed with wonder.'
+      - wrong: "Contraptions are so difficult!"
+        right: "Contractions are so difficult!"
+        explanation: '"Contraptions" are strange devices; "contractions" are shortened forms like "can''t".'
+      - wrong: "When the fighter balled his hand into a fist, I knew Frank was in trouble."
+        right: "When the fighter balled his hand into a fist, I knew Frank was in trouble."
+        explanation: Actually correct — "balled" (rolled into a ball) is different from "bawled" (cried loudly). Watch the pair carefully.
+      - wrong: "Please put everything back in it's place."
+        right: "Please put everything back in its place."
+        explanation: '"It''s" = "it is"; "its" is the possessive. No apostrophe in the possessive.'
+      - wrong: "Whose coming tomorrow?"
+        right: "Who's coming tomorrow?"
+        explanation: '"Who''s" = "who is"; "whose" is the possessive form.'
+      - wrong: "Someones car is parked in your's driveway."
+        right: "Someone's car is parked in your driveway."
+        explanation: Indefinite pronouns take 's; possessive pronouns (yours, his, hers, ours, theirs) never take an apostrophe.
+      - wrong: "Jose went to his union to make a formal complain."
+        right: "Jose went to his union to make a formal complaint."
+        explanation: '"Complain" is the verb; "complaint" is the noun — classic word-form confusion.'
+      - wrong: "I am appreciate of your message yesterday."
+        right: "I appreciate your message from yesterday."
+        explanation: '"Appreciate" is a verb; use it directly, not as "am appreciate" (which mixes forms).'
+
+  - id: register_tone
+    name: Register and Tone
+    description: Matching formality to the task — business emails and opinion essays need higher register than chats with friends.
+    errors:
+      - wrong: "I think I aced the test."
+        right: "I think I did well on the test."
+        explanation: '"Aced" is slang (low register); replace with a neutral or formal equivalent in testing.'
+      - wrong: "OMG did you see what he was wearing?"
+        right: "I'm impressed — did you see what he was wearing?"
+        explanation: Texting abbreviations (OMG, LOL, BTW) are jargon and inappropriate in formal responses.
+      - wrong: "We had heaps of snow this year, so I learned how to ski."
+        right: "We had a lot of snow this year, so I learned how to ski."
+        explanation: '"Heaps of" is colloquial; use "a lot of" or "a large amount of" in formal writing.'
+      - wrong: "I like the lead actor in the movie because he is super talented."
+        right: "I like the lead actor in the movie because he is very talented."
+        explanation: '"Super" as an intensifier is conversational; use "very" or "extremely" in formal writing.'
+      - wrong: "Hayley and Jacob got hitched in 1999."
+        right: "Hayley and Jacob got married in 1999."
+        explanation: '"Got hitched" is slang; "got married" is standard register.'
+      - wrong: "While visiting Niagara Falls, I spent a ton of money."
+        right: "While visiting Niagara Falls, I spent a great deal of money."
+        explanation: '"A ton of" is conversational; prefer "a great deal of" or "a large sum" in formal writing.'
+      - wrong: "I've got it."
+        right: "I have it."
+        explanation: Avoid "have got" contractions in formal writing; the simple "have" is cleaner.
+      - wrong: "I'm gonna attend the conference."
+        right: "I am going to attend the conference."
+        explanation: '"Gonna", "wanna", and "gotta" are spoken reductions — never write them in formal responses.'
+      - wrong: "The # should depend on the quality of the service."
+        right: "The number should depend on the quality of the service."
+        explanation: Symbols (#, @, &) are informal; spell them out in formal writing.
+      - wrong: "Are you coming to luncheon?"
+        right: "Are you coming to lunch?"
+        explanation: '"Luncheon" is old-fashioned and sounds stiff; modern standard English is "lunch".'
+      - wrong: "Hence, it was a failure."
+        right: "Therefore, it was a failure."
+        explanation: '"Hence" is overly formal/archaic; "therefore" or "so" reads more naturally.'
+
+  - id: punctuation
+    name: Punctuation
+    description: Commas, apostrophes, capitalization, and sentence endings — small marks that signal polish to raters.
+    errors:
+      - wrong: "My wonderful parents met twenty-nine years ago, they met on a rainy afternoon."
+        right: "My wonderful parents met twenty-nine years ago. They met on a rainy afternoon."
+        explanation: Comma splice — two independent clauses cannot be joined by a comma alone; use a period or add a conjunction.
+      - wrong: "We were tired from our busy day but, we wanted to see the show."
+        right: "We were tired from our busy day, but we wanted to see the show."
+        explanation: The comma belongs before the conjunction, not after it — never separate a conjunction from its clause.
+      - wrong: "First of all you are responsible for the daily correspondence."
+        right: "First of all, you are responsible for the daily correspondence."
+        explanation: Introductory words and phrases ("First of all", "However", "Consequently") are followed by a comma.
+      - wrong: "Ricky kissed his wife goodbye, and went off to work."
+        right: "Ricky kissed his wife goodbye and went off to work."
+        explanation: Do not use a comma between two verbs sharing the same subject (compound predicate).
+      - wrong: "Quebec located in the east of Canada, is a French-speaking province."
+        right: "Quebec, located in the east of Canada, is a French-speaking province."
+        explanation: Non-restrictive participial phrases need commas on both sides.
+      - wrong: "They are from canada and speak english."
+        right: "They are from Canada and speak English."
+        explanation: Capitalize countries, languages, and nationalities.
+      - wrong: "PLEASE FIND MY RESUME ALONG WITH A COVER LETTER IN THE ATTACHMENT."
+        right: "Please find my resume along with a cover letter in the attachment."
+        explanation: ALL-CAPS reads as shouting in written English; reserve capitals for proper nouns and sentence starts.
+      - wrong: "I wish I'd lived in the 60's."
+        right: "I wish I'd lived in the '60s."
+        explanation: The apostrophe marks omitted digits (19) before "60"; no apostrophe needed before the plural s.
+      - wrong: "Lucy and Fred 50th anniversary is next Friday."
+        right: "Lucy and Fred's 50th anniversary is next Friday."
+        explanation: Joint possession — add 's only to the last owner's name.
+      - wrong: "I wouldnt, shouldnt and wont!"
+        right: "I wouldn't, shouldn't, and won't!"
+        explanation: Contractions always require an apostrophe where letters are omitted.
+      - wrong: "We bought some of the local delicacies for you I hope you like them."
+        right: "We bought some of the local delicacies for you. I hope you like them."
+        explanation: End complete sentences with periods — don't run independent clauses together.
+      - wrong: "I wonder where he lives?"
+        right: "I wonder where he lives."
+        explanation: Embedded and reported questions are statements, not direct questions — no question mark.
+      - wrong: "Then, we met some really famous movie stars in the lobby of the hotel!!!"
+        right: "Then, we met some really famous movie stars in the lobby of the hotel!"
+        explanation: Use one exclamation mark only, and only when the content is truly surprising or emotional.

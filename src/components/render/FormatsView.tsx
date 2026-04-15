@@ -1,5 +1,5 @@
-import { Card, CardHeader, CardBody, CardTitle, CardSubtitle } from "../ui/Card";
-import { Badge, Chip } from "../ui/Badge";
+import { Card, CardHeader, CardContent, CardTitle, CardDescription } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 
 type Part = {
   id?: number;
@@ -28,89 +28,98 @@ function fmtTime(p: Part): string | null {
   return parts.length ? parts.join(" · ") : null;
 }
 
-export default function FormatsView({ data, accent }: { data: unknown; accent: string }) {
+function Section({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <div>
+      <div className="mb-1 text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+        {label}
+      </div>
+      {children}
+    </div>
+  );
+}
+
+export default function FormatsView({ data }: { data: unknown }) {
   const obj = data as { parts?: Part[]; tasks?: Part[] } | null;
   const items: Part[] = obj?.parts ?? obj?.tasks ?? [];
   if (items.length === 0) return null;
 
   return (
-    <div className="grid gap-4 sm:grid-cols-2">
+    <div className="grid gap-3 sm:gap-4 md:grid-cols-2">
       {items.map((p, i) => (
-        <Card key={p.id ?? i} accent={accent}>
-          <CardHeader>
-            <div className="flex items-start justify-between gap-3">
-              <div>
-                <CardTitle>
-                  <span className="mr-2 text-neutral-400">#{p.id ?? i + 1}</span>
-                  {p.name}
-                </CardTitle>
-                {fmtTime(p) && <CardSubtitle>{fmtTime(p)}</CardSubtitle>}
-              </div>
-              {p.format && (
-                <Badge variant="info" className="shrink-0">
+        <Card key={p.id ?? i}>
+          <CardHeader className="[&_[data-slot=card-action]]:self-center">
+            <CardTitle className="flex items-start gap-2">
+              <span className="inline-flex h-6 min-w-6 items-center justify-center rounded-md bg-primary px-1.5 text-xs font-semibold text-primary-foreground">
+                {p.id ?? i + 1}
+              </span>
+              <span className="leading-snug">{p.name}</span>
+            </CardTitle>
+            {fmtTime(p) && <CardDescription className="text-xs">{fmtTime(p)}</CardDescription>}
+            {p.format && (
+              <div data-slot="card-action">
+                <Badge variant="outline" className="text-[10px]">
                   {p.format.replaceAll("_", " ")}
                 </Badge>
-              )}
-            </div>
-          </CardHeader>
-          <CardBody className="space-y-3 text-sm">
-            {p.description && <p className="text-neutral-700 dark:text-neutral-300">{p.description}</p>}
-            {p.audio_type && (
-              <p className="text-neutral-600 dark:text-neutral-400">
-                <span className="font-medium">Audio:</span> {p.audio_type}
-              </p>
-            )}
-            {p.prompt_type && (
-              <p className="text-neutral-600 dark:text-neutral-400">
-                <span className="font-medium">Prompt:</span> {p.prompt_type}
-              </p>
-            )}
-            {p.skills_tested && p.skills_tested.length > 0 && (
-              <div>
-                <div className="mb-1 text-xs font-medium uppercase tracking-wide text-neutral-500">Skills tested</div>
-                <div className="flex flex-wrap gap-1">
-                  {p.skills_tested.map((s, j) => (
-                    <Chip key={j}>{s}</Chip>
-                  ))}
-                </div>
               </div>
             )}
+          </CardHeader>
+          <CardContent className="space-y-3 text-sm">
+            {p.description && <p className="leading-relaxed">{p.description}</p>}
+            {p.audio_type && (
+              <Section label="Audio">
+                <p className="text-muted-foreground">{p.audio_type}</p>
+              </Section>
+            )}
+            {p.prompt_type && (
+              <Section label="Prompt">
+                <p className="text-muted-foreground">{p.prompt_type}</p>
+              </Section>
+            )}
+            {p.skills_tested && p.skills_tested.length > 0 && (
+              <Section label="Skills tested">
+                <div className="flex flex-wrap gap-1">
+                  {p.skills_tested.map((s, j) => (
+                    <Badge key={j} variant="secondary" className="text-[11px]">
+                      {s}
+                    </Badge>
+                  ))}
+                </div>
+              </Section>
+            )}
             {p.scenario_examples && p.scenario_examples.length > 0 && (
-              <div>
-                <div className="mb-1 text-xs font-medium uppercase tracking-wide text-neutral-500">Example scenarios</div>
-                <ul className="list-disc space-y-1 pl-5 text-neutral-700 dark:text-neutral-300">
+              <Section label="Example scenarios">
+                <ul className="list-disc space-y-1 pl-5 text-muted-foreground">
                   {p.scenario_examples.map((s, j) => (
                     <li key={j}>{s}</li>
                   ))}
                 </ul>
-              </div>
+              </Section>
             )}
             {p.example_topic && (
-              <p className="text-neutral-600 dark:text-neutral-400">
-                <span className="font-medium">Example topic:</span> {p.example_topic}
-              </p>
+              <Section label="Example topic">
+                <p className="text-muted-foreground">{p.example_topic}</p>
+              </Section>
             )}
             {p.structure && p.structure.length > 0 && (
-              <div>
-                <div className="mb-1 text-xs font-medium uppercase tracking-wide text-neutral-500">Suggested structure</div>
-                <ol className="list-decimal space-y-1 pl-5 text-neutral-700 dark:text-neutral-300">
+              <Section label="Suggested structure">
+                <ol className="list-decimal space-y-1 pl-5 text-muted-foreground">
                   {p.structure.map((s, j) => (
                     <li key={j}>{s}</li>
                   ))}
                 </ol>
-              </div>
+              </Section>
             )}
             {p.tips && p.tips.length > 0 && (
-              <div>
-                <div className="mb-1 text-xs font-medium uppercase tracking-wide text-neutral-500">Tips</div>
-                <ul className="list-disc space-y-1 pl-5 text-neutral-700 dark:text-neutral-300">
+              <Section label="Tips">
+                <ul className="list-disc space-y-1 pl-5 text-muted-foreground">
                   {p.tips.map((s, j) => (
                     <li key={j}>{s}</li>
                   ))}
                 </ul>
-              </div>
+              </Section>
             )}
-          </CardBody>
+          </CardContent>
         </Card>
       ))}
     </div>

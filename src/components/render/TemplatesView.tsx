@@ -1,11 +1,10 @@
-import { Card, CardHeader, CardBody, CardTitle } from "../ui/Card";
-import { Badge } from "../ui/Badge";
+import { Card, CardHeader, CardContent, CardTitle, CardDescription } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 
 type EmailTemplate = { purpose?: string; register?: string; notes?: string; skeleton?: string };
 type SurveyTemplate = { stance?: string; notes?: string; skeleton?: string };
 
 function Skeleton({ text }: { text: string }) {
-  // Visual treatment: monospace block, but style <placeholders> in color to teach the substitution concept.
   const parts: Array<{ kind: "text" | "slot"; value: string }> = [];
   let i = 0;
   const re = /<[^>\n]+>/g;
@@ -18,8 +17,8 @@ function Skeleton({ text }: { text: string }) {
   if (i < text.length) parts.push({ kind: "text", value: text.slice(i) });
 
   return (
-    <pre className="overflow-x-auto rounded-lg border border-black/10 bg-neutral-50 p-4 text-xs leading-relaxed text-neutral-800 dark:border-white/10 dark:bg-neutral-900 dark:text-neutral-200">
-      <code>
+    <pre className="overflow-x-auto rounded-md border bg-muted/50 p-3 text-[11px] leading-relaxed sm:p-4 sm:text-xs">
+      <code className="whitespace-pre-wrap">
         {parts.map((p, idx) =>
           p.kind === "slot" ? (
             <span
@@ -43,37 +42,35 @@ function TemplateCard({
   register,
   notes,
   skeleton,
-  accent,
 }: {
   title: string;
   subtitle?: string;
   register?: string;
   notes?: string;
   skeleton: string;
-  accent: string;
 }) {
-  const registerVariant =
-    register?.startsWith("formal") ? "info" : register?.startsWith("informal") ? "warn" : "neutral";
   return (
-    <Card accent={accent}>
+    <Card>
       <CardHeader>
-        <div className="flex items-start justify-between gap-3">
-          <div>
-            <CardTitle className="capitalize">{title.replaceAll("_", " ")}</CardTitle>
-            {subtitle && <p className="mt-0.5 text-xs text-neutral-500 capitalize">{subtitle.replaceAll("_", " ")}</p>}
+        <CardTitle className="capitalize">{title.replaceAll("_", " ")}</CardTitle>
+        {subtitle && <CardDescription className="capitalize">{subtitle.replaceAll("_", " ")}</CardDescription>}
+        {register && (
+          <div data-slot="card-action">
+            <Badge variant="outline" className="capitalize">
+              {register.replaceAll("_", " ")}
+            </Badge>
           </div>
-          {register && <Badge variant={registerVariant}>{register.replaceAll("_", " ")}</Badge>}
-        </div>
+        )}
       </CardHeader>
-      <CardBody className="space-y-3">
-        {notes && <p className="text-sm text-neutral-700 dark:text-neutral-300">{notes}</p>}
+      <CardContent className="space-y-3">
+        {notes && <p className="text-sm leading-relaxed text-foreground/90">{notes}</p>}
         <Skeleton text={skeleton} />
-      </CardBody>
+      </CardContent>
     </Card>
   );
 }
 
-export default function TemplatesView({ data, accent }: { data: unknown; accent: string }) {
+export default function TemplatesView({ data }: { data: unknown }) {
   const d = data as { email?: EmailTemplate[]; survey_response?: SurveyTemplate[] } | null;
   if (!d) return null;
 
@@ -81,7 +78,7 @@ export default function TemplatesView({ data, accent }: { data: unknown; accent:
     <div className="space-y-8">
       {d.email && d.email.length > 0 && (
         <section>
-          <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide text-neutral-500">
+          <h3 className="mb-3 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
             Email templates
           </h3>
           <div className="grid gap-4 lg:grid-cols-2">
@@ -92,7 +89,6 @@ export default function TemplatesView({ data, accent }: { data: unknown; accent:
                 register={t.register}
                 notes={t.notes}
                 skeleton={t.skeleton ?? ""}
-                accent={accent}
               />
             ))}
           </div>
@@ -101,7 +97,7 @@ export default function TemplatesView({ data, accent }: { data: unknown; accent:
 
       {d.survey_response && d.survey_response.length > 0 && (
         <section>
-          <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide text-neutral-500">
+          <h3 className="mb-3 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
             Survey response templates
           </h3>
           <div className="grid gap-4 lg:grid-cols-2">
@@ -112,7 +108,6 @@ export default function TemplatesView({ data, accent }: { data: unknown; accent:
                 subtitle="stance"
                 notes={t.notes}
                 skeleton={t.skeleton ?? ""}
-                accent={accent}
               />
             ))}
           </div>

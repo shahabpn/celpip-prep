@@ -1,0 +1,143 @@
+tasks:
+  - id: 1
+    name: Giving Advice
+    prep_seconds: 30
+    response_seconds: 90
+    prompt_type: A friend or family member faces a decision or situation; you must give practical advice.
+    scenario_examples:
+      - A friend wants to get in shape.
+      - A brother is buying his first car.
+      - A friend is choosing a career.
+    structure:
+      - Brief empathy / acknowledgment of their situation.
+      - 2–3 concrete pieces of advice, each with a reason.
+      - Short encouraging close.
+    tips:
+      - Use modal verbs of suggestion ("You might want to...", "I'd recommend...", "One thing you could do...").
+      - Ground each suggestion in a reason the listener will find compelling.
+      - Don't moralize — this is practical advice, not a lecture.
+
+  - id: 2
+    name: Talking about a Personal Experience
+    prep_seconds: 30
+    response_seconds: 60
+    prompt_type: Describe a specific experience from your past — an achievement, a regret, a memorable event.
+    scenario_examples:
+      - Your favourite class in high school.
+      - Your biggest accomplishment.
+      - A purchase you regret.
+    structure:
+      - One-sentence set-up (what, when).
+      - 2–3 details that paint the scene.
+      - Why it matters to you / what you learned.
+    tips:
+      - Past tense throughout, with one present-tense reflection at the end.
+      - Pick a specific event, not a category ("the day I…", not "generally in school").
+      - Concrete sensory details land better than abstract labels.
+
+  - id: 3
+    name: Describing a Scene
+    prep_seconds: 30
+    response_seconds: 60
+    prompt_type: You see an image (people, place, activity) and describe what's happening.
+    scenario_examples:
+      - A messy bathroom with a plumber working.
+      - The entrance of a zoo on a busy day.
+      - A kitchen fire being put out.
+    structure:
+      - Overall scene (what / where / who).
+      - Two or three specific elements (foreground, background, action).
+      - One short inference about feelings or outcome.
+    tips:
+      - Use spatial prepositions — "in the foreground," "to the left," "behind the counter."
+      - Present continuous is the default ("A man is carrying...").
+      - Don't just list items — connect them into a story.
+
+  - id: 4
+    name: Making Predictions
+    prep_seconds: 30
+    response_seconds: 60
+    prompt_type: You see the same or a related image and predict what will happen next.
+    scenario_examples:
+      - What happens after the plumber finishes?
+      - How will the busy day at the zoo unfold?
+    structure:
+      - State the most likely next step.
+      - One or two "then" / "after that" consequences.
+      - Alternative or caveat ("unless…").
+    tips:
+      - 'Future forms: "will," "is going to," "probably," "likely."'
+      - Hedging adds nuance — "I'd imagine," "my guess is," "it wouldn't surprise me if."
+      - Connect predictions causally, not as a list.
+
+  - id: 5
+    name: Comparing and Persuading
+    prep_seconds: 60
+    response_seconds: 60
+    prompt_type: You have 3 options; pick the best one and persuade an interlocutor.
+    scenario_examples:
+      - Physiotherapy vs. hairdressing vs. photography as a career path.
+      - Travelling Europe by car, train, or plane.
+    structure:
+      - Declare your pick in the first 5 seconds.
+      - Concede each rejected option's appeal briefly.
+      - Give 2 strong reasons your choice wins.
+      - Short closing call ("That's why I'd go with X").
+    tips:
+      - Use comparative forms ("more flexible than," "cheaper than," "less stressful").
+      - Acknowledge trade-offs — pure cheerleading sounds weaker than balanced argument.
+      - Address the listener directly ("Think about it — ").
+
+  - id: 6
+    name: Dealing with a Difficult Situation
+    prep_seconds: 60
+    response_seconds: 60
+    prompt_type: A conflict — two commitments, a tough ask, a social dilemma. You decide which option to take and explain it to one of the affected parties.
+    scenario_examples:
+      - Your boss wants you to work on a day you planned to go fishing — call the boss.
+      - Your friend's graduation conflicts with your uncle's cruise — tell one of them.
+    structure:
+      - Address the person, softly frame the issue.
+      - Briefly explain the conflict.
+      - State your decision with a reason that respects them.
+      - Offer a make-up or alternative when possible.
+    tips:
+      - Soften with "I hate to say this," "I feel really bad," "I really wish I could."
+      - Don't dump the problem — present a decision.
+      - Appropriate register matters: boss = professional, friend = warm.
+
+  - id: 7
+    name: Expressing Opinions
+    prep_seconds: 30
+    response_seconds: 90
+    prompt_type: A general statement or question; you share your opinion with reasons.
+    scenario_examples:
+      - "Parents are the best teachers of their children."
+      - "Has easier food preparation improved people's lives?"
+    structure:
+      - State your position in one clear sentence.
+      - Reason 1 with an example.
+      - Reason 2 with an example.
+      - Brief conclusion or counterpoint.
+    tips:
+      - Use opinion markers ("In my view," "From my perspective," "I strongly believe").
+      - Give specific examples, not abstractions.
+      - Use 90 seconds fully — pace the two reasons evenly.
+
+  - id: 8
+    name: Describing an Unusual Situation
+    prep_seconds: 30
+    response_seconds: 60
+    prompt_type: An unfamiliar object, image, or scenario. You describe it to someone who can't see it.
+    scenario_examples:
+      - An abstract painting.
+      - Two different hotel lobbies you're comparing.
+    structure:
+      - One-sentence big-picture framing ("It's a painting / building / object that...").
+      - Shape, colour, size, position details.
+      - Compare it to something familiar.
+      - Brief personal reaction.
+    tips:
+      - Use approximation ("a bit like," "similar to," "it reminds me of").
+      - Start with the general (category, purpose), then zoom to details.
+      - Avoid "I don't know what it is" — commit to a best guess.

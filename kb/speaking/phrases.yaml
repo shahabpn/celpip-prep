@@ -1,0 +1,120 @@
+buying_time:
+  - phrase: "Well, let me think about this for a second..."
+    use_when: Opening a response you haven't fully planned.
+  - phrase: "That's a great question."
+    use_when: Opinion tasks where you need half a second.
+  - phrase: "Okay, so..."
+    use_when: A natural reset between beats.
+  - phrase: "Let me explain what I mean."
+    use_when: Before an elaboration.
+  - phrase: "I guess what I'm trying to say is..."
+    use_when: Wrapping up a rambling point.
+
+giving_advice:
+  - phrase: "You might want to consider..."
+    use_when: Gentle suggestion.
+  - phrase: "One thing you could do is..."
+    use_when: Opening your first piece of advice.
+  - phrase: "I would recommend..."
+    use_when: Confident, direct suggestion.
+  - phrase: "If I were you, I'd..."
+    use_when: Framing as personal hypothetical.
+  - phrase: "It might be worth..."
+    use_when: Soft suggestion about cost or effort.
+  - phrase: "Another option would be..."
+    use_when: Adding a second piece of advice.
+  - phrase: "I'd suggest starting with..."
+    use_when: Helping someone who's overwhelmed.
+  - phrase: "Trust me on this — ..."
+    use_when: Light emphasis based on your experience.
+
+sharing_opinions:
+  - phrase: "In my view,"
+    use_when: Opening an opinion.
+  - phrase: "Personally, I think..."
+    use_when: Informal opinion opener.
+  - phrase: "From my perspective,"
+    use_when: Slightly more formal.
+  - phrase: "I strongly believe that..."
+    use_when: Firm position.
+  - phrase: "What I'd argue is that..."
+    use_when: Structured, persuasive framing.
+  - phrase: "To be honest,"
+    use_when: Candid admission, especially of a dissenting view.
+  - phrase: "If you ask me,"
+    use_when: Informal, direct.
+  - phrase: "The way I see it,"
+    use_when: Casual but clear.
+
+making_comparisons:
+  - phrase: "A is more <adj> than B."
+    use_when: Basic comparative.
+  - phrase: "Compared to A, B is..."
+    use_when: Shifting frame of reference.
+  - phrase: "A stands out because..."
+    use_when: Introducing your pick in a 3-way choice.
+  - phrase: "While A offers X, B gives you Y."
+    use_when: Balanced contrast.
+  - phrase: "The key difference is..."
+    use_when: Surfacing the decisive factor.
+  - phrase: "A is a no-brainer if you want..."
+    use_when: Informal, punchy conclusion.
+  - phrase: "Even though A is cheaper, B is..."
+    use_when: Conceding a point before winning on another.
+
+hedging:
+  - phrase: "It might be..."
+  - phrase: "I'd imagine..."
+  - phrase: "It's likely that..."
+  - phrase: "I wouldn't be surprised if..."
+  - phrase: "My guess is..."
+  - phrase: "Probably,"
+  - phrase: "More than likely,"
+  - phrase: "In most cases,"
+  - phrase: "As far as I know,"
+
+describing_scenes:
+  - phrase: "In the foreground,"
+  - phrase: "In the background,"
+  - phrase: "To the left of <X>,"
+  - phrase: "In the middle of the image,"
+  - phrase: "You can see..."
+  - phrase: "Right next to..."
+  - phrase: "There's a / There are..."
+  - phrase: "It looks like..."
+  - phrase: "The atmosphere seems..."
+
+expressing_uncertainty:
+  - phrase: "I'm not entirely sure, but..."
+  - phrase: "I could be wrong, but..."
+  - phrase: "At a guess, I'd say..."
+  - phrase: "It's hard to say for certain,"
+  - phrase: "If I had to bet,"
+
+dealing_with_problems:
+  - phrase: "I hate to say this, but..."
+    use_when: Breaking bad news gently.
+  - phrase: "I feel really bad about this,"
+    use_when: Sincere apology opener.
+  - phrase: "I wish I could, but..."
+    use_when: Declining a request.
+  - phrase: "Would it be possible to...?"
+    use_when: Proposing an alternative.
+  - phrase: "Could we push it to...?"
+    use_when: Rescheduling.
+  - phrase: "I want to make this right — ..."
+    use_when: Offering a fix.
+  - phrase: "I'll make it up to you by..."
+    use_when: Closing with a concrete make-good.
+
+transitions:
+  - phrase: "First off,"
+  - phrase: "Another thing is,"
+  - phrase: "On top of that,"
+  - phrase: "And here's the thing —"
+  - phrase: "What's more,"
+  - phrase: "At the end of the day,"
+    use_when: Framing a conclusion.
+  - phrase: "So here's what I'd do,"
+  - phrase: "Anyway, that's just my two cents."
+    use_when: Informal sign-off on an opinion.

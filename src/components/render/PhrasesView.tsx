@@ -1,5 +1,5 @@
-import { Card, CardHeader, CardBody, CardTitle } from "../ui/Card";
-import { Chip } from "../ui/Badge";
+import { Card, CardHeader, CardContent, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 
 type PhraseItem = string | { phrase?: string; use_when?: string; word?: string; meaning?: string; example?: string };
 
@@ -15,8 +15,8 @@ function PhraseList({ items }: { items: PhraseItem[] }) {
         const { text, hint } = getPhrase(p);
         return (
           <li key={i} className="text-sm">
-            <span className="font-medium text-neutral-900 dark:text-neutral-100">{text}</span>
-            {hint && <span className="ml-2 text-xs text-neutral-500">— {hint}</span>}
+            <span className="font-medium">{text}</span>
+            {hint && <span className="ml-2 text-xs text-muted-foreground">— {hint}</span>}
           </li>
         );
       })}
@@ -24,31 +24,29 @@ function PhraseList({ items }: { items: PhraseItem[] }) {
   );
 }
 
-function GroupCard({ title, items, accent }: { title: string; items: PhraseItem[]; accent: string }) {
+function GroupCard({ title, items }: { title: string; items: PhraseItem[] }) {
   return (
-    <Card accent={accent}>
+    <Card size="sm">
       <CardHeader>
-        <CardTitle className="capitalize">
+        <CardTitle className="flex items-center gap-2 capitalize">
           {title.replaceAll("_", " ")}
-          <Chip className="ml-2">{items.length}</Chip>
+          <Badge variant="outline" className="text-[10px]">{items.length}</Badge>
         </CardTitle>
       </CardHeader>
-      <CardBody>
+      <CardContent>
         <PhraseList items={items} />
-      </CardBody>
+      </CardContent>
     </Card>
   );
 }
 
-export default function PhrasesView({ data, accent }: { data: unknown; accent: string }) {
+export default function PhrasesView({ data }: { data: unknown }) {
   const d = (data ?? {}) as Record<string, unknown>;
 
-  // Flat buckets (buying_time, giving_advice, ...) and nested (openings.formal_email, ...)
   const blocks: Array<{ title: string; groups: Array<{ name: string; items: PhraseItem[] }> }> = [];
 
   for (const [key, val] of Object.entries(d)) {
     if (Array.isArray(val)) {
-      // flat bucket
       blocks.push({
         title: key.replaceAll("_", " "),
         groups: [{ name: key, items: val as PhraseItem[] }],
@@ -70,10 +68,12 @@ export default function PhrasesView({ data, accent }: { data: unknown; accent: s
     <div className="space-y-8">
       {blocks.map((b, i) => (
         <section key={i}>
-          <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide text-neutral-500">{b.title}</h3>
-          <div className="grid gap-4 sm:grid-cols-2">
+          <h3 className="mb-3 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+            {b.title}
+          </h3>
+          <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
             {b.groups.map((g) => (
-              <GroupCard key={g.name} title={g.name} items={g.items} accent={accent} />
+              <GroupCard key={g.name} title={g.name} items={g.items} />
             ))}
           </div>
         </section>

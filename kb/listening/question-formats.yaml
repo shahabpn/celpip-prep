@@ -1,0 +1,79 @@
+parts:
+  - id: 1
+    name: Listening to Problem Solving
+    approx_questions: 8
+    format: multiple_choice_4_options
+    audio_type: Two-person conversation — a customer with a problem and a service representative who helps solve it.
+    scenario_examples:
+      - Shopper asking a sales assistant about a tablet tutorial.
+      - Patron asking a restaurant server about a menu item.
+      - Client asking a receptionist about a medical appointment.
+    skills_tested:
+      - Understanding main ideas and details
+      - Recognizing offers, suggestions, acceptances, and refusals
+      - Distinguishing 'will' (certain future) from 'would' (conditional possibility)
+      - Making inferences from what's implied but not stated
+
+  - id: 2
+    name: Listening to a Daily Life Conversation
+    approx_questions: 5
+    format: multiple_choice_4_options
+    audio_type: A 1.5–2 minute dialogue between two people in a day-to-day setting (family, friends, colleagues).
+    scenario_examples:
+      - A spouse explaining why they're late home (traffic, oil spill).
+      - Friends planning a weekend.
+      - Colleagues discussing a work task.
+    skills_tested:
+      - Identifying the 5 Ws (who/what/where/when/why) and how
+      - Not being misled by key words that match the audio but don't answer the question
+
+  - id: 3
+    name: Listening for Information
+    approx_questions: 6
+    format: multiple_choice_4_options
+    audio_type: A longer (2–2.5 minute) informational dialogue — often an interview on a specialized topic.
+    scenario_examples:
+      - A woman being interviewed about the history of Canadian schools.
+      - An expert being interviewed about a scientific topic.
+    skills_tested:
+      - Following factual content and cause/effect
+      - Capturing statistics, dates, and proper nouns
+      - Inferring when content isn't explicit
+
+  - id: 4
+    name: Listening to a News Item
+    approx_questions: 5
+    format: drop_down_menu_sentence_completion
+    audio_type: A short news report similar to Canadian radio/TV news.
+    scenario_examples:
+      - A local news story about a community event.
+      - A report about weather or traffic.
+    skills_tested:
+      - Capturing key facts on first hearing
+      - Choosing the word that preserves meaning in a paraphrase
+
+  - id: 5
+    name: Listening to a Discussion
+    approx_questions: 8
+    format: drop_down_menu_sentence_completion
+    audio_type: A video clip showing 3 people in discussion, each sharing different perspectives.
+    scenario_examples:
+      - Three colleagues debating a project direction.
+      - Three friends discussing a lifestyle choice.
+    skills_tested:
+      - Attributing opinions to the correct speaker
+      - Tracking multiple positions at once
+      - Spotting agreement vs. disagreement cues
+
+  - id: 6
+    name: Listening to Viewpoints
+    approx_questions: 6
+    format: drop_down_menu_sentence_completion
+    audio_type: A report that lays out two (or more) contrasting viewpoints on a single topic.
+    scenario_examples:
+      - A report on the pros and cons of remote work.
+      - A report presenting both sides of a public policy issue.
+    skills_tested:
+      - Separating fact from opinion
+      - Following argument structure (claim, reason, counter)
+      - Identifying what each side concedes or rejects

@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# KB maintenance scripts (optional, not needed at runtime)
+kb/_fix-yaml.js

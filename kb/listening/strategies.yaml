@@ -1,0 +1,55 @@
+before_audio:
+  - strategy: Preview the question stem (not the options) during any lead-in.
+    why: Gives your ear a target so you know what to listen for while the audio plays.
+  - strategy: Predict vocabulary the topic will likely use.
+    why: When predicted words show up, you recognize them instantly; when they don't, you save attention for the real keywords.
+  - strategy: Reset between parts — don't carry frustration from one part into the next.
+    why: Each part is independent. A weak Part 2 doesn't damage Part 3 unless your mindset does.
+
+during_audio:
+  - strategy: Take short notes — names, numbers, reasons, negations — using abbreviations.
+    why: You hear the audio once. Your memory for exact detail fades within seconds; a 2-word note holds it.
+  - strategy: Listen for negatives ('not', 'don't', "wasn't", 'hardly'). They flip the meaning.
+    why: Part 1 questions regularly hinge on whether someone was worried vs. not worried, willing vs. unwilling.
+  - strategy: Distinguish 'will' (certain) from 'would' (possible/conditional).
+    why: A question that says "Does he decide to take the tutorial?" depends on whether he 'will' go or 'would' go.
+  - strategy: Keep listening even when you miss a word.
+    why: You can answer most questions from the surrounding context; stopping to worry about one word makes you miss the next sentence.
+
+after_audio:
+  - strategy: Eliminate two wrong answers before choosing.
+    why: CELPIP distractors often repeat key words from the audio without matching the meaning. Elimination protects against the key-word trap.
+  - strategy: Choose the best answer, not the only possible one — multiple options may be partly true.
+    why: Scoring rewards the single most accurate paraphrase.
+  - strategy: If truly stuck, guess and move on.
+    why: No points deducted, and dwelling costs you on the next question.
+
+question_types:
+  specific_information:
+    tip: Listen for the exact fact (a name, date, place, number). Correct answers are often a paraphrase of what was stated.
+  inference:
+    tip: The answer is not directly said — you combine two or more stated facts to deduce it. Ask, "What would have to be true given what I just heard?"
+  main_idea:
+    tip: Ignore details; focus on what the speaker is overall trying to communicate. The correct answer summarizes; distractors pull out one small detail.
+  attitude_opinion:
+    tip: Listen for tone words ('unfortunately', 'fortunately', 'luckily', 'I'm afraid'), hedges, and emphasis — they carry the feeling more than the facts.
+
+by_part:
+  part_1:
+    - Write key vocabulary + opposite. The dialogue often turns on agree/disagree, accept/decline.
+    - Practice phrases people use to decline politely ('I'll leave it for now', "I'm fine, thanks"). These are common answer cues.
+  part_2:
+    - Track the 5 Ws — who, what, where, when, why. Most questions target one of them.
+    - 'Don''t let matching keywords mislead you: "fire trucks" appeared, but the answer was "oil spill".'
+  part_3:
+    - Notice discourse markers that signal a shift ('actually', 'on the other hand', 'however').
+    - Expect at least one inference question — the speaker won't say the answer verbatim.
+  part_4:
+    - News items pack numbers and names. Jot them in a column as you hear them.
+    - The drop-down paraphrases the news — choose the word that fits grammar AND meaning.
+  part_5:
+    - Label your notes by speaker (A/B/C). Questions ask which speaker said what.
+    - Watch for partial agreement: Speaker B may agree with A on point 1 but disagree on point 2.
+  part_6:
+    - Map the two viewpoints in two columns. Each argument sits in one column or the other.
+    - Identify concessions ('while it's true that…') — they're often tested.

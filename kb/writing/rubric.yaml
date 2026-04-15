@@ -1,0 +1,86 @@
+criteria:
+  - name: Coherence/Meaning
+    description: >-
+      How smoothly and effectively ideas flow together to form a meaningful, coherent whole.
+      Raters look for clearly explained ideas, logical organization, and the ability to express
+      precise or deeper levels of meaning.
+    factors:
+      - Organization and clarity
+      - Depth of meaning
+    levels:
+      clb_9_plus: >-
+        Ideas are well organized and clearly related. Meaning is deep, expressive, and at times
+        abstract. The reader follows the argument effortlessly.
+      clb_7_8: >-
+        Ideas are organized and at times there is deep and expressive meaning. The message is
+        clear and focused throughout.
+      clb_5_6: >-
+        Ideas are somewhat organized, but there could be more depth in meaning. The message is
+        generally understandable but may feel thin or repetitive.
+
+  - name: Vocabulary
+    description: >-
+      How well the writer uses vocabulary, idioms, and phrases to make ideas understandable.
+      Raters check range, precision, natural use, and the ability to combine words to express
+      exact meaning.
+    factors:
+      - Word choice and natural use
+      - Precision and accuracy
+    levels:
+      clb_9_plus: >-
+        A rich vocabulary makes word choice very natural, precise, and accurate. Idioms and
+        collocations are handled with ease; weak verbs like "make/do/big/say" are replaced
+        with specific alternatives.
+      clb_7_8: >-
+        A well-rounded vocabulary makes word choice mostly natural, precise, and accurate.
+        Minor slips occur but do not obscure meaning.
+      clb_5_6: >-
+        A sufficient vocabulary makes word choice somewhat natural but there are small errors
+        in precision and accuracy; awkward or repetitive phrasing is visible.
+
+  - name: Readability
+    description: >-
+      How intelligible and fluent the writing is. Raters evaluate grammar, word form, spelling,
+      punctuation, paragraphing, transitions, and sentence variety.
+    factors:
+      - Word form, spelling, grammar, punctuation
+      - Format and paragraphing
+      - Transitions and connectors
+      - Sentence variety (simple, compound, complex)
+    levels:
+      clb_9_plus: >-
+        Advanced language structure supports effortless readability. Word form, spelling,
+        punctuation, grammar, paragraphing, and transitions are consistently strong.
+      clb_7_8: >-
+        Effective language structure enables consistently clear and easy comprehensibility.
+        Occasional minor errors do not interfere with meaning.
+      clb_5_6: >-
+        Sufficient language structure enables mostly clear comprehension. Errors in word form,
+        spelling, punctuation, grammar, paragraphing, or transitions do not cause major
+        problems but are noticeable.
+
+  - name: Task Fulfillment
+    description: >-
+      How well the content addresses the task requirements. Raters ask whether every bullet
+      has been covered, whether the tone matches the social context, and whether the word count
+      is within range.
+    factors:
+      - Relevance and completeness
+      - Tone appropriate for audience
+      - Length and word count (150-200, with 10% tolerance)
+    levels:
+      clb_9_plus: >-
+        The task is fully completed with convincing, specific information. The tone is completely
+        appropriate. Word count is within the required range (150-200 words).
+      clb_7_8: >-
+        The task is completed with sufficient information and an appropriate tone. Word count is
+        within 10% of the range (135-220).
+      clb_5_6: >-
+        The task is completed but could include more information. Tone is mostly appropriate.
+        Word count may drift too low or too high.
+
+rater_notes:
+  - Two raters score each task independently.
+  - Each rater assigns one level per category; the four ratings combine into a task score.
+  - Task 1 and Task 2 each count for 50% of the overall Writing score.
+  - Responses that are blank, totally off-topic, or incomprehensible receive no score.

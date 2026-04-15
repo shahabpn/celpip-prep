@@ -5,7 +5,7 @@ import matter from "gray-matter";
 import { remark } from "remark";
 import remarkHtml from "remark-html";
 
-const KB_ROOT = path.join(process.cwd(), "..", "kb");
+const KB_ROOT = path.join(process.cwd(), "kb");
 
 export type Section = "reading" | "writing" | "listening" | "speaking";
 

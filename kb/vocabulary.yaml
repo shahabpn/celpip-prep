@@ -1,0 +1,823 @@
+# CELPIP Vocabulary
+# Sources:
+#   - /Users/moodiaan/Desktop/CELPIP/pdfs/extracted/common-errors.txt
+#   - /Users/moodiaan/Desktop/CELPIP/pdfs/extracted/writing-mad.txt
+#   - /Users/moodiaan/Desktop/CELPIP/pdfs/extracted/speaking-practice.txt
+#   - /Users/moodiaan/Desktop/CELPIP/pdfs/extracted/study-guide.txt
+#
+# All headwords are taken from "Key Terms" lists or example sentences in those
+# files. Example sentences that appear verbatim in the source are marked
+# "source: verbatim"; sentences I composed to illustrate the word in CELPIP
+# context are marked "source: composed" (the word itself still comes from the
+# source files). The dedicated CELPIP vocabulary PDF was a scanned image and
+# could not be OCR'd, so this list draws from the four text sources above.
+
+themes:
+  - id: work_career
+    name: Work & Career
+    words:
+      - word: delegate
+        part_of_speech: verb
+        meaning: to assign a task or responsibility to someone else
+        example: '"A good manager knows how to delegate tasks to team members."'
+        celpip_use: writing
+        source: composed
+        synonyms: [assign, hand off]
+      - word: morale
+        part_of_speech: noun
+        meaning: the confidence and enthusiasm of a group, especially at work
+        example: '"The cruise would boost staff morale before the holidays."'
+        celpip_use: writing
+        source: verbatim
+      - word: burned out
+        part_of_speech: adj
+        meaning: exhausted from overwork or stress
+        example: '"After six months of overtime, the employees felt completely burned out."'
+        celpip_use: all
+        source: composed
+      - word: rejuvenate
+        part_of_speech: verb
+        meaning: to restore energy and freshness
+        example: '"A week off would rejuvenate the team."'
+        celpip_use: writing
+        source: composed
+      - word: commute
+        part_of_speech: noun
+        meaning: the daily trip between home and work
+        example: '"My commute is a nightmare during rush hour."'
+        celpip_use: all
+        source: verbatim
+      - word: rewarding
+        part_of_speech: adj
+        meaning: giving a sense of satisfaction or fulfillment
+        example: '"Teaching is a rewarding career even when the pay is modest."'
+        celpip_use: all
+        source: composed
+        synonyms: [fulfilling, gratifying]
+      - word: reputation
+        part_of_speech: noun
+        meaning: the general opinion people hold of someone or something
+        example: '"He wants to do a good job because his reputation depends on it."'
+        celpip_use: speaking
+        source: verbatim
+      - word: responsibilities
+        part_of_speech: noun
+        meaning: duties or tasks one is expected to perform
+        example: '"Besides recording the minutes, I make sure the members are well informed of their responsibilities."'
+        celpip_use: writing
+        source: composed
+      - word: asset
+        part_of_speech: noun
+        meaning: a useful or valuable quality or person
+        example: '"Your education and experience make you an asset to our organization."'
+        celpip_use: writing
+        source: verbatim
+      - word: proactive
+        part_of_speech: adj
+        meaning: acting in advance to prevent problems
+        example: '"We need to take proactive measures to ensure office security."'
+        celpip_use: writing
+        source: verbatim
+      - word: ensure
+        part_of_speech: verb
+        meaning: to make certain something happens
+        example: '"These steps will ensure the project stays on schedule."'
+        celpip_use: writing
+        source: composed
+      - word: implement
+        part_of_speech: verb
+        meaning: to put a plan or system into effect
+        example: '"The college should implement the healthcare plan next semester."'
+        celpip_use: writing
+        source: verbatim
+
+  - id: daily_life
+    name: Daily Life & Home
+    words:
+      - word: amenities
+        part_of_speech: noun
+        meaning: useful or desirable features of a place
+        example: '"The campground has the perfect amenities to host a big group."'
+        celpip_use: writing
+        source: verbatim
+      - word: tenant
+        part_of_speech: noun
+        meaning: a person who rents a property
+        example: '"The new elevator would benefit every tenant in the building."'
+        celpip_use: writing
+        source: verbatim
+      - word: renovate
+        part_of_speech: verb
+        meaning: to repair and improve a building
+        example: '"They plan to renovate the store next summer."'
+        celpip_use: writing
+        source: composed
+      - word: postpone
+        part_of_speech: verb
+        meaning: to move an event to a later time
+        example: '"I have to postpone the presentation until next week."'
+        celpip_use: writing
+        source: verbatim
+      - word: hassle
+        part_of_speech: noun
+        meaning: an annoying inconvenience
+        example: '"Finding parking downtown is such a hassle."'
+        celpip_use: speaking
+        source: composed
+      - word: chores
+        part_of_speech: noun
+        meaning: routine household tasks
+        example: '"On Saturdays we spend the morning doing chores."'
+        celpip_use: speaking
+        source: composed
+      - word: household
+        part_of_speech: noun
+        meaning: the people living together in one home
+        example: '"Every household in the neighbourhood received the notice."'
+        celpip_use: writing
+        source: composed
+      - word: practical
+        part_of_speech: adj
+        meaning: useful in everyday life
+        example: '"The elevator would offer more practical benefits to the tenants than a paint job."'
+        celpip_use: writing
+        source: verbatim
+      - word: affordable
+        part_of_speech: adj
+        meaning: reasonably priced; within one's budget
+        example: '"Healthcare overseas is affordable and the doctors are well-trained."'
+        celpip_use: writing
+        source: verbatim
+      - word: figure out
+        part_of_speech: verb
+        meaning: to work something out; to understand
+        example: '"The plumber is trying to figure out how to fix the water leak."'
+        celpip_use: speaking
+        source: verbatim
+      - word: wander
+        part_of_speech: verb
+        meaning: to walk around without a clear destination
+        example: '"Customers tend to wander when the aisles aren''t clearly labelled."'
+        celpip_use: speaking
+        source: composed
+
+  - id: education
+    name: Education & Learning
+    words:
+      - word: knowledgeable
+        part_of_speech: adj
+        meaning: well-informed about a subject
+        example: '"She was really knowledgeable about the subject and always helped us."'
+        celpip_use: speaking
+        source: verbatim
+      - word: approachable
+        part_of_speech: adj
+        meaning: easy to talk to; friendly
+        example: '"Unlike other teachers, she was really approachable."'
+        celpip_use: speaking
+        source: verbatim
+      - word: engaging
+        part_of_speech: adj
+        meaning: holding one's attention; interesting
+        example: '"Her classes were so engaging that I never got bored."'
+        celpip_use: all
+        source: verbatim
+      - word: encouraging
+        part_of_speech: adj
+        meaning: supportive and motivating
+        example: '"An encouraging teacher can make or break a student''s confidence."'
+        celpip_use: speaking
+        source: verbatim
+      - word: curriculum
+        part_of_speech: noun
+        meaning: the subjects that make up a course of study
+        example: '"The new curriculum includes more hands-on science."'
+        celpip_use: writing
+        source: composed
+      - word: tuition
+        part_of_speech: noun
+        meaning: the fee charged for instruction
+        example: '"Even though the tuition cost is double, you would easily make it back in a year."'
+        celpip_use: writing
+        source: verbatim
+      - word: scholarship
+        part_of_speech: noun
+        meaning: a grant of money to support education
+        example: '"I wanted to congratulate you on being awarded the scholarship."'
+        celpip_use: writing
+        source: verbatim
+      - word: entrance exams
+        part_of_speech: noun
+        meaning: tests taken to qualify for a school or program
+        example: '"The entrance exams for that program are brutal."'
+        celpip_use: speaking
+        source: verbatim
+      - word: achievement
+        part_of_speech: noun
+        meaning: a thing done successfully through effort
+        example: '"Graduating was my proudest achievement."'
+        celpip_use: speaking
+        source: verbatim
+      - word: acquire
+        part_of_speech: verb
+        meaning: to gain possession of or learn
+        example: '"Kako is attending college in order to acquire more knowledge."'
+        celpip_use: writing
+        source: verbatim
+      - word: aspect
+        part_of_speech: noun
+        meaning: a particular part or feature
+        example: '"One aspect of the course that I really enjoyed was the lab work."'
+        celpip_use: writing
+        source: verbatim
+      - word: concentrate
+        part_of_speech: verb
+        meaning: to focus one's attention
+        example: '"I find it hard to concentrate when students are rowdy."'
+        celpip_use: writing
+        source: verbatim
+
+  - id: health_wellbeing
+    name: Health & Wellbeing
+    words:
+      - word: nutritional
+        part_of_speech: adj
+        meaning: related to the nutrients in food
+        example: '"The hospital meals lack nutritional balance."'
+        celpip_use: writing
+        source: verbatim
+      - word: replenish
+        part_of_speech: verb
+        meaning: to restore or fill up again
+        example: '"A home-cooked meal helps replenish your energy."'
+        celpip_use: writing
+        source: verbatim
+      - word: preservatives
+        part_of_speech: noun
+        meaning: substances added to food to prevent spoiling
+        example: '"Most microwavable dinners are loaded with preservatives."'
+        celpip_use: writing
+        source: verbatim
+      - word: cardio
+        part_of_speech: noun
+        meaning: exercise that raises the heart rate
+        example: '"I do cardio three times a week to stay in shape."'
+        celpip_use: speaking
+        source: composed
+      - word: toned
+        part_of_speech: adj
+        meaning: having firm, well-defined muscles
+        example: '"She looks toned because she lifts weights regularly."'
+        celpip_use: speaking
+        source: composed
+      - word: consistency
+        part_of_speech: noun
+        meaning: the quality of staying the same over time
+        example: '"Consistency is the secret to seeing results at the gym."'
+        celpip_use: speaking
+        source: composed
+      - word: routine
+        part_of_speech: noun
+        meaning: a regular pattern of activity
+        example: '"My morning routine includes a quick workout and breakfast."'
+        celpip_use: all
+        source: composed
+      - word: relieve
+        part_of_speech: verb
+        meaning: to reduce pain, stress, or difficulty
+        example: '"A warm bath helps relieve sore muscles."'
+        celpip_use: writing
+        source: verbatim
+      - word: refreshing
+        part_of_speech: adj
+        meaning: giving new energy or freshness
+        example: '"A crisp morning walk is refreshing after a long work week."'
+        celpip_use: speaking
+        source: verbatim
+      - word: incident
+        part_of_speech: noun
+        meaning: an event, especially an unpleasant one
+        example: '"A trained driver can handle any incident on the road."'
+        celpip_use: writing
+        source: verbatim
+      - word: checkups
+        part_of_speech: noun
+        meaning: routine medical examinations
+        example: '"Regular checkups catch problems early."'
+        celpip_use: writing
+        source: verbatim
+      - word: respiratory
+        part_of_speech: adj
+        meaning: relating to breathing and the lungs
+        example: '"Air pollution causes serious respiratory problems."'
+        celpip_use: writing
+        source: verbatim
+
+  - id: technology
+    name: Technology
+    words:
+      - word: install
+        part_of_speech: verb
+        meaning: to set up equipment or software so it can be used
+        example: '"The plumber will install a new mirror tomorrow."'
+        celpip_use: writing
+        source: verbatim
+      - word: replace
+        part_of_speech: verb
+        meaning: to put something new in the place of something old
+        example: '"We need to replace the broken photocopier."'
+        celpip_use: writing
+        source: verbatim
+      - word: equipment
+        part_of_speech: noun
+        meaning: the items needed for a purpose (uncountable)
+        example: '"Photography equipment is really expensive."'
+        celpip_use: writing
+        source: verbatim
+      - word: footage
+        part_of_speech: noun
+        meaning: filmed or recorded video
+        example: '"Security footage helped identify the perpetrator."'
+        celpip_use: writing
+        source: verbatim
+      - word: scanner
+        part_of_speech: noun
+        meaning: a device that reads printed text or images
+        example: '"Put your carry-on bag through the scanner at security."'
+        celpip_use: speaking
+        source: verbatim
+      - word: coverage
+        part_of_speech: noun
+        meaning: the extent to which something is covered (e.g., by insurance or a network)
+        example: '"The healthcare plan offers excellent coverage at a low rate."'
+        celpip_use: writing
+        source: verbatim
+      - word: browse
+        part_of_speech: verb
+        meaning: to look through something casually, especially online
+        example: '"Have you browsed Kijiji for a used car yet?"'
+        celpip_use: speaking
+        source: composed
+      - word: disinfect
+        part_of_speech: verb
+        meaning: to clean something to destroy germs
+        example: '"Disinfect the counters before you start cooking."'
+        celpip_use: writing
+        source: verbatim
+      - word: initiate
+        part_of_speech: verb
+        meaning: to start or begin (often a formal process)
+        example: '"A new plan has been initiated to modernize our workplace."'
+        celpip_use: writing
+        source: verbatim
+      - word: customize
+        part_of_speech: verb
+        meaning: to modify something to suit a particular person or task
+        example: '"Parents can customize their child''s lunch to match food preferences."'
+        celpip_use: writing
+        source: verbatim
+
+  - id: environment
+    name: Environment & Nature
+    words:
+      - word: outdoors
+        part_of_speech: noun
+        meaning: the open air; the natural world outside
+        example: '"I really enjoy working outdoors, especially in the spring."'
+        celpip_use: speaking
+        source: verbatim
+      - word: exotic
+        part_of_speech: adj
+        meaning: from or characteristic of a distant foreign country
+        example: '"She wants to take an exotic vacation somewhere warm."'
+        celpip_use: writing
+        source: verbatim
+      - word: crisp
+        part_of_speech: adj
+        meaning: (of air) cool, fresh, and pleasant
+        example: '"I love a crisp fall morning when the leaves are turning."'
+        celpip_use: speaking
+        source: verbatim
+      - word: balmy
+        part_of_speech: adj
+        meaning: (of weather) pleasantly warm
+        example: '"Hawaii has balmy weather year-round."'
+        celpip_use: writing
+        source: verbatim
+      - word: thundershowers
+        part_of_speech: noun
+        meaning: short, heavy rain accompanied by thunder
+        example: '"Afternoon thundershowers roll through almost every day in the tropics."'
+        celpip_use: writing
+        source: verbatim
+      - word: halt
+        part_of_speech: verb
+        meaning: to stop; to bring to an end
+        example: '"The city council should halt construction during school hours."'
+        celpip_use: writing
+        source: verbatim
+      - word: prevent
+        part_of_speech: verb
+        meaning: to stop something from happening
+        example: '"A fence around the lake would prevent the ducks from wandering onto the path."'
+        celpip_use: writing
+        source: verbatim
+      - word: depleted
+        part_of_speech: adj
+        meaning: largely used up; emptied
+        example: '"The ozone layer around the Earth is being depleted."'
+        celpip_use: reading
+        source: verbatim
+      - word: phenomenon
+        part_of_speech: noun
+        meaning: an observable fact or event
+        example: '"Climate change is a phenomenon we can all see in our weather."'
+        celpip_use: writing
+        source: composed
+      - word: enormous
+        part_of_speech: adj
+        meaning: extremely large
+        example: '"We drove past enormous trees on the way down the coast."'
+        celpip_use: speaking
+        source: verbatim
+
+  - id: community_society
+    name: Community & Society
+    words:
+      - word: socialize
+        part_of_speech: verb
+        meaning: to mix with others in a friendly way
+        example: '"A potluck is a great way for neighbours to socialize."'
+        celpip_use: writing
+        source: verbatim
+      - word: potluck
+        part_of_speech: noun
+        meaning: a meal where everyone brings food to share
+        example: '"We''re hosting a potluck for the whole apartment block on Saturday."'
+        celpip_use: writing
+        source: verbatim
+      - word: bylaw
+        part_of_speech: noun
+        meaning: a local law or regulation
+        example: '"The city should implement a noise bylaw for construction."'
+        celpip_use: writing
+        source: verbatim
+      - word: residents
+        part_of_speech: noun
+        meaning: people who live in a particular place
+        example: '"The airport would benefit the residents in several ways."'
+        celpip_use: writing
+        source: verbatim
+      - word: perpetrator
+        part_of_speech: noun
+        meaning: a person who commits a crime
+        example: '"Security footage helped identify the perpetrator of the petty theft."'
+        celpip_use: reading
+        source: verbatim
+      - word: measures
+        part_of_speech: noun
+        meaning: steps or actions taken to achieve a goal
+        example: '"We need proactive measures to ensure everyone''s safety."'
+        celpip_use: writing
+        source: verbatim
+      - word: witness
+        part_of_speech: verb
+        meaning: to see an event take place
+        example: '"I witnessed several incidents of rowdy behaviour in the library."'
+        celpip_use: writing
+        source: verbatim
+      - word: parties
+        part_of_speech: noun
+        meaning: (legal/formal) groups of people involved in a situation
+        example: '"Both parties must agree to the new terms."'
+        celpip_use: reading
+        source: verbatim
+      - word: hinder
+        part_of_speech: verb
+        meaning: to delay or obstruct
+        example: '"Loose gravel on the path would hinder people with disabilities."'
+        celpip_use: writing
+        source: verbatim
+      - word: bond
+        part_of_speech: verb
+        meaning: to build a close relationship
+        example: '"The team retreat helped everyone bond and rejuvenate."'
+        celpip_use: writing
+        source: verbatim
+
+  - id: travel_transportation
+    name: Travel & Transportation
+    words:
+      - word: overseas
+        part_of_speech: adv
+        meaning: in or to a foreign country across the sea
+        example: '"We travelled overseas for our honeymoon last year."'
+        celpip_use: writing
+        source: verbatim
+      - word: departures
+        part_of_speech: noun
+        meaning: the act of leaving; the area where flights leave an airport
+        example: '"Check the departures board for your gate number."'
+        celpip_use: listening
+        source: verbatim
+      - word: arrivals
+        part_of_speech: noun
+        meaning: the act of arriving; the area where flights land
+        example: '"We''ll meet you at arrivals, level two."'
+        celpip_use: listening
+        source: verbatim
+      - word: boarding pass
+        part_of_speech: noun
+        meaning: a document allowing a passenger to board a flight
+        example: '"Have your boarding pass and passport ready at the gate."'
+        celpip_use: listening
+        source: verbatim
+      - word: carry on
+        part_of_speech: noun
+        meaning: luggage small enough to be taken into the cabin
+        example: '"Most airlines allow one carry on and one personal item."'
+        celpip_use: listening
+        source: verbatim
+      - word: dealership
+        part_of_speech: noun
+        meaning: a business that sells vehicles
+        example: '"Some people prefer buying cars from a dealership because there''s less risk."'
+        celpip_use: speaking
+        source: verbatim
+      - word: haggle
+        part_of_speech: verb
+        meaning: to bargain aggressively over a price
+        example: '"In a private sale you can haggle more over the price."'
+        celpip_use: speaking
+        source: verbatim
+      - word: spontaneous
+        part_of_speech: adj
+        meaning: done without planning
+        example: '"We took a spontaneous road trip down the coast."'
+        celpip_use: speaking
+        source: verbatim
+      - word: intimidating
+        part_of_speech: adj
+        meaning: making someone feel afraid or nervous
+        example: '"A huge airport can be intimidating for first-time travellers."'
+        celpip_use: writing
+        source: verbatim
+      - word: unforgettable
+        part_of_speech: adj
+        meaning: impossible to forget; memorable
+        example: '"Our trip to Banff was an unforgettable moment for all of us."'
+        celpip_use: speaking
+        source: verbatim
+
+  - id: opinion_argument
+    name: Opinion & Argument (for surveys and essays)
+    words:
+      - word: personally
+        part_of_speech: adv
+        meaning: from one's own point of view
+        example: '"Personally, I think the college should implement the healthcare plan."'
+        celpip_use: writing
+        source: verbatim
+      - word: drawbacks
+        part_of_speech: noun
+        meaning: disadvantages; negatives
+        example: '"Despite the drawbacks, the benefits outweigh the costs."'
+        celpip_use: writing
+        source: verbatim
+      - word: downside
+        part_of_speech: noun
+        meaning: a negative aspect
+        example: '"The downside of living downtown is the noise."'
+        celpip_use: writing
+        source: verbatim
+      - word: outweigh
+        part_of_speech: verb
+        meaning: to be greater or more important than
+        example: '"The benefits would outweigh the temporary tax increase."'
+        celpip_use: writing
+        source: verbatim
+      - word: appealing
+        part_of_speech: adj
+        meaning: attractive or interesting
+        example: '"City life is appealing, but it isn''t what people make it out to be."'
+        celpip_use: writing
+        source: verbatim
+      - word: tempting
+        part_of_speech: adj
+        meaning: attractive; hard to resist
+        example: '"Free lunch is a tempting option for busy parents."'
+        celpip_use: writing
+        source: verbatim
+      - word: worthwhile
+        part_of_speech: adj
+        meaning: worth the time, money, or effort
+        example: '"The extra tuition is worthwhile if it leads to a rewarding career."'
+        celpip_use: writing
+        source: verbatim
+      - word: stance
+        part_of_speech: noun
+        meaning: a stated position or attitude on a topic
+        example: '"You should take a clear stance on the subject at the beginning of your answer."'
+        celpip_use: writing
+        source: verbatim
+      - word: acknowledge
+        part_of_speech: verb
+        meaning: to accept or admit that something is true
+        example: '"It is important to acknowledge the advantages of the other side."'
+        celpip_use: writing
+        source: composed
+      - word: ultimately
+        part_of_speech: adv
+        meaning: in the end; finally
+        example: '"At the end of the day, ultimately, parents are the best teachers."'
+        celpip_use: writing
+        source: composed
+      - word: big picture
+        part_of_speech: noun
+        meaning: the overall situation or long-term outcome
+        example: '"Looking at the big picture, city life has more drawbacks than benefits."'
+        celpip_use: writing
+        source: verbatim
+      - word: consider
+        part_of_speech: verb
+        meaning: to think about carefully before deciding
+        example: '"Please consider my application as soon as possible."'
+        celpip_use: writing
+        source: verbatim
+
+  - id: formal_register
+    name: Formal Register (upgrades for informal words)
+    description: '"Higher-register replacements for conversational vocabulary — useful for lifting CLB 7 writing toward CLB 9+."'
+    words:
+      - word: therefore
+        part_of_speech: adv
+        meaning: for that reason; consequently (formal substitute for "so")
+        example: '"I don''t sleep well; therefore, I''m always tired."'
+        celpip_use: writing
+        source: verbatim
+      - word: consequently
+        part_of_speech: adv
+        meaning: as a result (formal substitute for "so")
+        example: '"Consequently, we had to skip lunch."'
+        celpip_use: writing
+        source: verbatim
+      - word: nevertheless
+        part_of_speech: adv
+        meaning: in spite of that (formal substitute for "but still")
+        example: '"I am terrified of the ocean. Nevertheless, I can''t say no to a free cruise."'
+        celpip_use: writing
+        source: verbatim
+      - word: in spite of
+        part_of_speech: phrase
+        meaning: despite; without being prevented by
+        example: '"In spite of going to bed early, I still can''t sleep."'
+        celpip_use: writing
+        source: verbatim
+      - word: regarding
+        part_of_speech: preposition
+        meaning: about; concerning (formal substitute for "about")
+        example: '"This message is regarding the appointment I booked last week."'
+        celpip_use: writing
+        source: verbatim
+      - word: utmost
+        part_of_speech: adj
+        meaning: greatest possible
+        example: '"I believe it is of utmost importance that we solve these issues immediately."'
+        celpip_use: writing
+        source: verbatim
+      - word: ongoing
+        part_of_speech: adj
+        meaning: continuing to happen
+        example: '"I am writing to discuss a problem that has been ongoing for several months."'
+        celpip_use: writing
+        source: verbatim
+      - word: temporarily
+        part_of_speech: adv
+        meaning: for a limited time
+        example: '"Taxes would increase temporarily, but residents would reap long-term benefits."'
+        celpip_use: writing
+        source: verbatim
+      - word: eagerly
+        part_of_speech: adv
+        meaning: with enthusiasm
+        example: '"The community would eagerly welcome the new facility."'
+        celpip_use: writing
+        source: verbatim
+      - word: thoroughly
+        part_of_speech: adv
+        meaning: completely and carefully
+        example: '"Please review the proposal thoroughly before the meeting."'
+        celpip_use: writing
+        source: verbatim
+      - word: primarily
+        part_of_speech: adv
+        meaning: mainly; for the most part
+        example: '"Our diet consists primarily of vegetables and grains."'
+        celpip_use: writing
+        source: verbatim
+      - word: persist
+        part_of_speech: verb
+        meaning: to continue firmly in spite of opposition
+        example: '"If the noise persists, I''ll have to speak with the librarian again."'
+        celpip_use: writing
+        source: verbatim
+      - word: endeavours
+        part_of_speech: noun
+        meaning: serious efforts toward a goal
+        example: '"I wish you the best in your future endeavours."'
+        celpip_use: writing
+        source: verbatim
+
+collocations:
+  - head: make
+    items:
+      - make a decision
+      - make an effort
+      - make progress
+      - make a mistake
+      - make a formal complaint
+      - make up an excuse
+      - make an offer
+      - make sense
+      - make sure
+  - head: take
+    items:
+      - take a break
+      - take action
+      - take a look
+      - take over responsibilities
+      - take advantage of
+      - take place
+      - take notes
+      - take into account
+      - take a test drive
+  - head: do
+    items:
+      - do the laundry
+      - do errands
+      - do one's homework
+      - do research
+      - do business
+      - do harm
+      - do a favour
+      - do one's best
+  - head: have
+    items:
+      - have a blast
+      - have experience
+      - have an opportunity
+      - have a conversation
+      - have an effect on
+      - have a look
+      - have trouble (with)
+      - have a headache
+  - head: strong
+    items:
+      - strong opinion
+      - strong evidence
+      - strong case
+      - strong argument
+      - strong support
+      - strong relationship
+      - strong economy
+  - head: heavy
+    items:
+      - heavy traffic
+      - heavy machinery
+      - heavy rain
+      - heavy workload
+      - heavy responsibility
+  - head: get
+    items:
+      - get a job
+      - get a loan
+      - get married
+      - get in touch with
+      - get soaked
+      - get along with
+      - get promoted
+      - get under control
+  - head: pay
+    items:
+      - pay attention
+      - pay a visit
+      - pay the bill
+      - pay taxes
+      - pay a compliment
+      - pay respect
+  - head: break
+    items:
+      - break the bank
+      - break a habit
+      - break the news
+      - break the rules
+      - break a record
+      - break the silence
+  - head: raise
+    items:
+      - raise awareness
+      - raise a concern
+      - raise taxes
+      - raise a family
+      - raise money
+      - raise the issue

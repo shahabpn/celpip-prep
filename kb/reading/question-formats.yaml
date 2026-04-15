@@ -1,0 +1,63 @@
+parts:
+  - id: 1
+    name: Reading Correspondence
+    time_minutes: 11
+    approx_questions: 11
+    format: multiple_choice_and_drop_down
+    description: >-
+      You read an email between two people (often family, friends, or colleagues). You then
+      answer questions about the first email, and complete a reply by choosing the best
+      word/phrase from drop-down menus.
+    skills_tested:
+      - Understanding details and the writer's purpose
+      - Matching tone and register
+      - Making inferences from indirect statements
+      - Picking the word that fits both grammar and meaning in a reply
+    example_topic: A friend inviting someone to visit Tofino; recipient's reply explaining travel plans.
+
+  - id: 2
+    name: Reading to Apply a Diagram
+    time_minutes: 9
+    approx_questions: 8
+    format: multiple_choice_and_drop_down
+    description: >-
+      You see a short diagram — a floor plan, rental listing, schedule, directions, recipe —
+      and an email asking about it. Use the diagram to answer the email's questions, then
+      fill drop-downs to complete a reply.
+    skills_tested:
+      - Quickly scanning visuals for specific facts
+      - Matching information from diagram to email questions
+      - Precision on numbers, labels, and spatial details
+    example_topic: An apartment rental listing; questions about rent, location, pet policy.
+
+  - id: 3
+    name: Reading for Information
+    time_minutes: 10
+    approx_questions: 9
+    format: drop_down_menu_sentence_completion
+    description: >-
+      You read a longer informational passage (4–5 paragraphs, ~400–500 words) on a general
+      topic — history, nature, civic life. You answer by picking words to complete summary
+      sentences about the passage.
+    skills_tested:
+      - Identifying main ideas and supporting details
+      - Understanding cause and effect
+      - Vocabulary in context
+      - Inferring author intent
+    example_topic: The mule deer population in western Canada.
+
+  - id: 4
+    name: Reading for Viewpoints
+    time_minutes: 13
+    approx_questions: 10
+    format: drop_down_menu_sentence_completion
+    description: >-
+      You read an article presenting multiple perspectives on a topic (often a news piece
+      quoting experts or community members), followed by a reader's online comment. You
+      complete sentences about what each party believes.
+    skills_tested:
+      - Attributing opinions to the correct speaker or source
+      - Fact vs. opinion distinction
+      - Tone (approving, skeptical, neutral)
+      - Inference across two linked texts (article + comment)
+    example_topic: Whether social networking helps or harms relationships.

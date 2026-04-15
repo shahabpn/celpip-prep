@@ -1,0 +1,120 @@
+signal_words:
+  contrast:
+    - however
+    - although
+    - whereas
+    - on the other hand
+    - yet
+    - nevertheless
+    - in contrast
+    - despite
+    - by comparison
+  cause_effect:
+    - therefore
+    - as a result
+    - consequently
+    - because of this
+    - thus
+    - hence
+    - owing to
+    - due to
+  addition:
+    - moreover
+    - furthermore
+    - in addition
+    - also
+    - besides
+    - what is more
+    - additionally
+    - not only ... but also
+  sequence:
+    - first
+    - subsequently
+    - then
+    - next
+    - afterward
+    - finally
+    - meanwhile
+    - prior to
+  emphasis:
+    - indeed
+    - notably
+    - in fact
+    - especially
+    - above all
+    - particularly
+    - clearly
+    - certainly
+  exemplifying:
+    - for example
+    - for instance
+    - such as
+    - to illustrate
+    - in particular
+    - namely
+
+tone_indicators:
+  positive:
+    - admirably
+    - fortunately
+    - encouragingly
+    - impressively
+    - remarkably
+    - thankfully
+    - commendable
+    - promising
+  negative:
+    - unfortunately
+    - regrettably
+    - disappointingly
+    - alarmingly
+    - troublingly
+    - sadly
+    - inadequate
+    - questionable
+  neutral:
+    - apparently
+    - reportedly
+    - it appears
+    - according to
+    - seemingly
+    - based on
+    - arguably
+
+common_reading_vocabulary:
+  - word: implement
+    meaning: to put into effect; to carry out
+    example: The city plans to implement the new transit policy next spring.
+  - word: encounter
+    meaning: to meet or come across, often unexpectedly
+    example: Residents may encounter temporary road closures during the festival.
+  - word: allocate
+    meaning: to assign or distribute something for a purpose
+    example: Funds will be allocated to parks and community centres.
+  - word: assess
+    meaning: to evaluate or estimate
+    example: Inspectors will assess the damage after the storm.
+  - word: disregard
+    meaning: to ignore or pay no attention to
+    example: Many drivers disregard the speed limit on this stretch.
+  - word: mitigate
+    meaning: to make less severe
+    example: The tarp helped mitigate the water damage.
+  - word: prevailing
+    meaning: most common or dominant at a given time
+    example: The prevailing view is that prices will stabilize.
+  - word: feasible
+    meaning: possible; practical to do
+    example: Expanding the park is feasible if the budget allows.
+  - word: sustain
+    meaning: to keep going; to support
+    example: The program cannot sustain itself without volunteers.
+  - word: underscore
+    meaning: to emphasize
+    example: The report underscores the need for new housing.
+  - word: scrutinize
+    meaning: to examine closely
+    example: Auditors scrutinize every expense report.
+  - word: bolster
+    meaning: to support or strengthen
+    example: New evidence bolstered the argument.

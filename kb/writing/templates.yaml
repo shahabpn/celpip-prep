@@ -1,0 +1,163 @@
+email:
+  - purpose: formal_complaint
+    register: formal
+    notes: >-
+      Use when writing to a company, city council, hospital manager, store manager, or other
+      organization about a problem. Keep emotions controlled — express disappointment, not anger.
+      Use "I am writing" not "I'm writing".
+    skeleton: |
+      Dear <recipient / Dear City Council / To Whom It May Concern>,
+
+      I am writing to express a concern I have about <issue>. <One sentence of context: where, when, who>.
+
+      The problem is that <specific issue>. <Concrete example with a date or detail>. This has been very difficult for me because <personal impact>.
+
+      May I suggest <polite, specific fix>. <One sentence explaining why this would help>. This would allow <positive outcome for others>.
+
+      Thank you for taking this into consideration.
+
+      Sincerely,
+      <Your name>
+
+  - purpose: formal_request
+    register: formal
+    notes: >-
+      Use when asking for money, permission, a change in policy, or action. Lead with purpose;
+      end with a clear, polite ask.
+    skeleton: |
+      Dear <recipient>,
+
+      I am writing to request <what you need> on behalf of <who / why it matters>.
+
+      <One paragraph introducing the organization, event, or situation. Include one concrete detail.>
+
+      <One paragraph explaining exactly what you are asking for and how it will be used. Include numbers or specifics.>
+
+      I would greatly appreciate your support, and I would be happy to provide any further information you might need.
+
+      Sincerely,
+      <Your name>
+
+  - purpose: informal_invitation
+    register: informal
+    notes: >-
+      Use when writing to family, close friends, or someone you know well. Contractions (I'm, it's,
+      you're) are fine. Warm, enthusiastic tone.
+    skeleton: |
+      Hi <name>,
+
+      I just wanted to send you a quick email to <invite you to / tell you about> <event>.
+
+      <One paragraph describing the event: when, where, what.> I think it's going to be a blast!
+
+      <One paragraph with a personal reason why they should come or what you'll do together.>
+
+      Let me know what you think! <Specific question: Can you make it? Want me to pick you up?>
+
+      Looking forward to seeing you,
+      <Your name>
+
+  - purpose: informal_advice
+    register: informal
+    notes: >-
+      Use when writing to a cousin, friend, or sibling to advise on a decision. Soft openings
+      like "just wanted to give you my two cents" work well.
+    skeleton: |
+      Hi <name>,
+
+      I just wanted to send you a quick email about <situation>. I heard <what's going on>, and I wanted to give you my two cents.
+
+      I would definitely encourage you to <recommended action>. <Personal story or example: "After I did X, I found that...">.
+
+      Don't worry about <their concern>. <Reassurance with a concrete reason or example>.
+
+      Anyway, just wanted to share my thoughts. If I can help with anything, just let me know.
+
+      <Closing>,
+      <Your name>
+
+  - purpose: apology
+    register: informal_or_formal
+    notes: >-
+      Use when you cannot keep a promise (repaying a loan, missing an event, delivering late).
+      Acknowledge, explain, propose a new plan, thank them.
+    skeleton: |
+      Dear <name>,
+
+      I just wanted to send you an email to discuss <what you promised>. I'm so sorry to say that a situation has come up, and I won't be able to <keep the original plan>.
+
+      <One paragraph explaining what happened — briefly and honestly.> I'm doing everything I can to <make it right>.
+
+      <One paragraph with a concrete new plan: amounts, dates, next steps.>
+
+      I really appreciate your kindness and patience!
+
+      <Closing>,
+      <Your name>
+
+  - purpose: thank_you
+    register: formal
+    notes: >-
+      Use when thanking an organizer, host, or professional — often paired with a polite suggestion
+      for improvement.
+    skeleton: |
+      Dear <recipient>,
+
+      I want to thank you for <what they did / event>. I thoroughly enjoyed <specific detail>. There was, however, one thing I would like to bring to your attention.
+
+      <One paragraph on the issue or suggestion, with a concrete example.>
+
+      I would like to suggest <specific improvement>. <One sentence on why it would help.>
+
+      Thank you for taking this into consideration, and I look forward to <next event / continued partnership>.
+
+      Regards,
+      <Your name>
+
+survey_response:
+  - stance: agree_strongly
+    notes: >-
+      Use when you clearly prefer one option. Acknowledge the other side briefly with
+      "Even though..." then spend two paragraphs defending your choice.
+    skeleton: |
+      I personally think <chosen option> would be a better choice. Even though <acknowledge the other option's appeal>, I believe <chosen option> would <main benefit> for several reasons.
+
+      The first benefit would be <reason 1>. <Two sentences of elaboration.> For example, <concrete example, ideally with numbers or a real place>.
+
+      Another reason why <chosen option> is better is because <reason 2>. <Two sentences of elaboration.> <Concrete example or comparison>.
+
+      Considering these reasons, I believe <chosen option> would benefit <community / staff / family> greatly. Again, these are my personal beliefs, but I will support whatever <the decision-maker> decides to do.
+
+      I appreciate the opportunity to provide input on this issue.
+
+  - stance: disagree
+    notes: >-
+      Use when opposing a proposal (new tax, new project, new policy). Same structure; lead with
+      a clear rejection framed as a preference.
+    skeleton: |
+      I personally think <rejected option> is not the right choice for our <community / company>. Even though <acknowledge one valid point>, I believe <alternative> would serve us better for several reasons.
+
+      Firstly, <reason 1>. <Elaboration with a real concern>. For example, <specific example>.
+
+      Secondly, <reason 2>. <Elaboration>. <Specific example>.
+
+      Given these reasons, I believe we should choose <alternative>. Again, this is my personal opinion, but I will support whatever decision is made.
+
+      I appreciate the opportunity to provide input on this issue.
+
+  - stance: balanced
+    notes: >-
+      Use when you see merit in both options but lean one way. Useful when the prompt involves
+      trade-offs like cost vs. quality.
+    skeleton: |
+      Both options have real merit, but on balance I would choose <chosen option>. <One sentence weighing the trade-off>.
+
+      On one hand, <other option> offers <advantage>. <Brief concession>. However, <turn>.
+
+      The first reason I prefer <chosen option> is <reason 1>. <Example>.
+
+      Additionally, <reason 2>. <Example>.
+
+      Considering these reasons, I believe <chosen option> is the better investment, though I understand why others might disagree. I will support whatever the group decides.
+
+      I appreciate the opportunity to provide input on this issue.
